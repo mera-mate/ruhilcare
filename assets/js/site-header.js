@@ -50,15 +50,9 @@
  };
  }
 
- function linkClass(active, mobile) {
- if (mobile) {
- return active
- ? "rounded-md px-2 py-2 text-base bg-secondary text-accent"
- : "rounded-md px-2 py-2 text-base text-foreground/80";
- }
- return active
- ? "text-sm text-accent transition-colors"
- : "text-sm text-foreground/80 transition-colors hover:text-accent";
+ function linkClass(active) {
+ const base = "site-header__nav-link";
+ return active ? `${base} is-active-nav` : base;
  }
 
  function desktopDropdownClass(active) {
@@ -86,7 +80,7 @@
  const href = ctx.service(item.slug);
  const active = ctx.file === item.slug;
  if (mobile) {
- return `<a href="${href}" class="nav-link flex items-center gap-3 rounded-lg px-2 py-2 text-sm ${active ? "is-active-nav" : "text-foreground/75 hover:bg-accent/10 hover:text-accent"}"${active ? ' aria-current="page"' : ""}>
+ return `<a href="${href}" class="mobile-nav-panel__subitem nav-link flex items-center gap-3${active ? " is-active-nav" : ""}"${active ? ' aria-current="page"' : ""}>
  <img src="${ctx.assets}images/${item.img}" alt="" width="36" height="36" loading="lazy" class="h-9 w-9 shrink-0 rounded-md object-cover">
  <span class="leading-tight">${item.label}</span>
  </a>`;
@@ -137,50 +131,54 @@
  </div>`;
  }
 
+ function mobileNavItemClass(active) {
+ const base = "mobile-nav-panel__item";
+ return active ? `${base} is-active-nav` : base;
+ }
+
  function renderMobileNav(ctx, activeSection, regHref) {
  const serviceItems = MAIN_SERVICES.map((item) => renderServiceItem(ctx, item, true)).join("\n ");
  const coreItems = CORE_SUPPORTS.map(({ slug, label }) => {
  const href = ctx.service(slug);
  const isActive = ctx.file === slug;
- return `<a href="${href}" class="nav-link rounded-md px-2 py-2 text-sm ${isActive ? "is-active-nav" : "text-foreground/75 hover:bg-accent/10 hover:text-accent"}"${isActive ? ' aria-current="page"' : ""}>${label}</a>`;
+ return `<a href="${href}" class="mobile-nav-panel__subitem nav-link${isActive ? " is-active-nav" : ""}"${isActive ? ' aria-current="page"' : ""}>${label}</a>`;
  }).join("\n ");
 
  const simpleLink = (id, label, href) => {
  const active = activeSection === id;
- return `<a href="${href}" class="${linkClass(active, true)}"${active ? ' aria-current="page"' : ""}>${label}</a>`;
+ return `<a href="${href}" class="${mobileNavItemClass(active)} mobile-nav-panel__item--solo"${active ? ' aria-current="page"' : ""}>${label}</a>`;
+ };
+
+ const dropdownRow = (id, label, href, active, subId, subHtml) => {
+ return `<div class="mobile-nav-panel__group">
+ <div class="mobile-nav-panel__row${active ? " is-active-nav" : ""}">
+ <a href="${href}" class="${mobileNavItemClass(active)}"${active ? ' aria-current="page"' : ""}>${label}</a>
+ <button type="button" data-mobile-dropdown-toggle="${id}" aria-label="Toggle ${label}" aria-expanded="false" class="mobile-nav-panel__chevron">
+ <i data-lucide="chevron-down" class="nav-chevron h-5 w-5 transition-transform"></i>
+ </button>
+ <span class="mobile-nav-panel__row-fill" aria-hidden="true"></span>
+ </div>
+ <div id="mobile-sub-${subId}" class="mobile-nav-panel__sub hidden">
+ ${subHtml}
+ </div>
+ </div>`;
  };
 
  return `<div id="mobile-nav-backdrop" class="mobile-nav-backdrop hidden lg:hidden" aria-hidden="true"></div>
  <div id="mobile-nav" class="mobile-nav-panel hidden border-t border-border bg-background lg:hidden" aria-label="Mobile navigation">
- <div class="mobile-nav-panel__inner container-prose flex flex-col gap-1 py-4">
+ <div class="mobile-nav-panel__inner container-prose">
+ <nav class="mobile-nav-panel__list">
  ${simpleLink("home", "Home", `${ctx.root}index.html`)}
  ${simpleLink("about", "About Us", ctx.page("about.html"))}
- <div class="flex flex-col">
- <div class="flex items-center">
- <a href="${ctx.page("services.html")}" class="nav-link flex-1 rounded-md px-3 py-2 text-base ${activeSection === "services" ? "is-active-nav" : "text-foreground/80 hover:text-accent hover:bg-accent/10"}"${activeSection === "services" ? ' aria-current="page"' : ""}>Services</a>
- <button type="button" data-mobile-dropdown-toggle="services" aria-label="Toggle Services" aria-expanded="false" class="rounded-md p-2 text-foreground/70">
- <i data-lucide="chevron-down" class="nav-chevron h-5 w-5 transition-transform"></i>
- </button>
- </div>
- <div id="mobile-sub-services" class="hidden ml-2 flex flex-col gap-1 border-l border-border/60 pl-3">
- ${serviceItems}
- </div>
- </div>
- <div class="flex flex-col">
- <div class="flex items-center">
- <a href="${ctx.page("core-supports.html")}" class="nav-link flex-1 rounded-md px-3 py-2 text-base ${activeSection === "core" ? "is-active-nav" : "text-foreground/80 hover:text-accent hover:bg-accent/10"}"${activeSection === "core" ? ' aria-current="page"' : ""}>Core Supports</a>
- <button type="button" data-mobile-dropdown-toggle="core" aria-label="Toggle Core Supports" aria-expanded="false" class="rounded-md p-2 text-foreground/70">
- <i data-lucide="chevron-down" class="nav-chevron h-5 w-5 transition-transform"></i>
- </button>
- </div>
- <div id="mobile-sub-core" class="hidden ml-2 flex flex-col gap-1 border-l border-border/60 pl-3">
- ${coreItems}
- </div>
- </div>
+ ${dropdownRow("services", "Services", ctx.page("services.html"), activeSection === "services", "services", serviceItems)}
+ ${dropdownRow("core", "Core Supports", ctx.page("core-supports.html"), activeSection === "core", "core", coreItems)}
  ${simpleLink("ndis", "NDIS", ctx.page("ndis.html"))}
  ${simpleLink("feedback", "Feedback", ctx.page("feedback.html"))}
- <a href="${regHref}" class="mt-2 rounded-full bg-accent px-5 py-3 text-center text-sm font-medium text-accent-foreground">Register Interest</a>
- <a href="tel:1300011500" class="mt-2 text-center text-sm text-muted-foreground">Call 1300 011 500</a>
+ </nav>
+ <div class="mobile-nav-panel__footer">
+ <a href="${regHref}" class="mobile-nav-panel__cta">Register Interest</a>
+ <a href="tel:1300011500" class="mobile-nav-panel__phone">Call 1300 011 500</a>
+ </div>
  </div>
  </div>`;
  }
