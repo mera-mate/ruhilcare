@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link rel="icon" href="../assets/favicon.png" type="image/png">
+ <link rel="apple-touch-icon" href="../assets/favicon.png">
+
+ <title>NDIS Price Guide — Ruhil Care</title>
+ <meta name="description" content="Understand NDIS pricing for Ruhil Care supports. We charge at official NDIS price limits with no hidden fees — transparent rates for personal care, community participation, SIL and more.">
+ <link rel="canonical" href="price-guide.html">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="../assets/css/custom.css">
+ <script src="https://cdn.tailwindcss.com"></script>
+ <script>
+ tailwind.config = {
+ theme: {
+ extend: {
+ colors: {
+ background: 'oklch(1 0 0)', foreground: 'oklch(0.18 0.06 255)',
+ primary: 'oklch(0.22 0.14 255)', 'primary-foreground': 'oklch(1 0 0)',
+ secondary: 'oklch(0.93 0.03 255)', muted: 'oklch(0.94 0.02 255)',
+ 'muted-foreground': 'oklch(0.50 0.04 255)', accent: 'oklch(0.66 0.22 40)',
+ 'accent-foreground': 'oklch(1 0 0)', border: 'oklch(0.88 0.02 255)',
+ cream: 'oklch(0.96 0.015 250)', sage: 'oklch(0.60 0.08 255)',
+ card: 'oklch(1 0 0)',
+ },
+ fontFamily: { display: ['Manrope', 'system-ui', 'sans-serif'], sans: ['Manrope', 'system-ui', 'sans-serif'] },
+ },
+ },
+ };
+ </script>
+</head>
+<body class="price-guide-page flex min-h-screen flex-col">
+
+ <header id="site-header"></header>
+
+ <main class="flex-1 page-transition-in">
+
+ <!-- Hero -->
+ <section class="price-guide-hero relative min-h-[420px] overflow-hidden md:min-h-[500px]">
+ <img src="../assets/images/cecil-park-hq-banner.png" alt="" width="1920" height="840" class="absolute inset-0 h-full w-full object-cover object-[center_42%] sm:object-center">
+ <div class="absolute inset-0 bg-gradient-to-r from-black/90 via-black/75 to-black/30"></div>
+ <div class="price-guide-hero__content container-prose flex min-h-[420px] flex-col justify-center py-16 md:min-h-[500px] md:py-20">
+ <div class="max-w-2xl">
+ <div class="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-white backdrop-blur">
+ <i data-lucide="receipt" class="h-3.5 w-3.5 text-accent"></i> NDIS Pricing 2025-26
+ </div>
+ <h1 class="mt-5 font-display text-4xl font-bold leading-[1.08] text-white sm:text-5xl md:text-6xl">
+ Transparent pricing, <span class="text-accent">no surprises.</span>
+ </h1>
+ <p class="mt-5 max-w-xl text-base leading-relaxed text-white/90 md:text-lg">
+ Ruhil Care bills at the official NDIS price limits for each support item — with clear
+ service agreements and monthly statements so you always know where your plan funding goes.
+ </p>
+ <div class="mt-8 flex flex-wrap gap-3">
+ <a href="#service-rates" class="inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-semibold text-accent-foreground shadow-lg transition hover:-translate-y-0.5 hover:bg-accent/90">
+ View support rates <i data-lucide="arrow-down" class="h-4 w-4"></i>
+ </a>
+ <a href="register-interest.html" class="inline-flex items-center gap-2 rounded-full border border-white/35 bg-white/10 px-6 py-3 text-sm font-semibold text-white backdrop-blur transition hover:bg-white/20">
+ Request a quote <i data-lucide="arrow-right" class="h-4 w-4"></i>
+ </a>
+ <a href="https://www.ndis.gov.au/providers/pricing-and-payments/pricing/pricing-arrangements-and-price-limits" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-3 text-sm font-semibold text-white/90 hover:text-white">
+ Official NDIS PAPL <i data-lucide="external-link" class="h-4 w-4"></i>
+ </a>
+ </div>
+ </div>
+ </div>
+ </section>
+
+ <!-- Trust strip -->
+ <div class="services-trust-strip">
+ <div class="container-prose trust-strip-4col grid grid-cols-4 gap-2 py-6 sm:gap-4 sm:py-8">
+ <div class="services-trust-stat">
+ <div class="services-trust-stat__value">$0</div>
+ <div class="services-trust-stat__label">Hidden mark-ups</div>
+ </div>
+ <div class="services-trust-stat">
+ <div class="services-trust-stat__value">100%</div>
+ <div class="services-trust-stat__label">PAPL compliant</div>
+ </div>
+ <div class="services-trust-stat">
+ <div class="services-trust-stat__value">2025-26</div>
+ <div class="services-trust-stat__label">Current rates</div>
+ </div>
+ <div class="services-trust-stat">
+ <div class="services-trust-stat__value">Monthly</div>
+ <div class="services-trust-stat__label">Itemised statements</div>
+ </div>
+ </div>
+ </div>
+<!-- Jump nav -->
+ <nav class="services-jump-nav" aria-label="Price guide sections">
+ <div class="container-prose">
+ <div class="services-jump-nav__inner">
+ <a href="#understanding-papl" class="services-jump-nav__link"><i data-lucide="book-open"></i> Understanding PAPL</a>
+ <a href="#how-we-charge" class="services-jump-nav__link"><i data-lucide="list-ordered"></i> How we charge</a>
+ <a href="#service-rates" class="services-jump-nav__link"><i data-lucide="table"></i> Service rates</a>
+ <a href="#time-rates" class="services-jump-nav__link"><i data-lucide="clock"></i> Time of day</a>
+ <a href="#resources" class="services-jump-nav__link"><i data-lucide="download"></i> NDIA resources</a>
+ <a href="ndis.html" class="services-jump-nav__link"><i data-lucide="info"></i> About NDIS</a>
+ </div>
+ </div>
+ </nav>
+
+ <!-- What is PAPL -->
+ <section id="understanding-papl" class="container-prose scroll-mt-36 py-16 md:py-20">
+ <div class="grid gap-10 lg:grid-cols-3 lg:items-start">
+ <div class="lg:col-span-2 space-y-5">
+ <div class="text-xs uppercase tracking-[0.2em] text-accent">Understanding NDIS pricing</div>
+ <h2 class="font-display text-3xl font-bold text-primary md:text-4xl">What are pricing arrangements &amp; price limits?</h2>
+ <p class="text-lg leading-relaxed text-foreground/85">
+ The NDIS <strong>Pricing Arrangements and Price Limits</strong> (PAPL) is the official
+ document that sets the rules and maximum rates providers can charge for NDIS supports.
+ It helps participants get value for money while giving providers clarity on how to bill.
+ </p>
+ <p class="text-foreground/80">
+ Price limits are the <em>maximum</em> a registered provider can charge — not a fixed
+ price. You and your provider can agree on a lower rate. All rules in the PAPL must be
+ followed by registered providers.
+ </p>
+ <p class="text-sm text-foreground/60">
+ The current 2025-26 arrangements were updated effective <strong>24 November 2025</strong>.
+ Rates shown below are national limits for metropolitan NSW (MMM 1-5) unless noted.
+ </p>
+ <a href="https://www.ndis.gov.au/providers/pricing-and-payments/pricing/pricing-arrangements-and-price-limits" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-5 py-2.5 text-sm font-semibold text-accent transition hover:bg-accent/15">
+ Read the official PAPL on ndis.gov.au <i data-lucide="external-link" class="h-4 w-4"></i>
+ </a>
+ </div>
+ <aside class="price-glance p-7">
+ <h3 class="font-display text-xl font-bold text-primary">At a glance</h3>
+ <ul class="mt-5 space-y-3 text-sm">
+ <li class="flex gap-2 text-foreground/90"><i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i><span>We bill at NDIS price limits only</span></li>
+ <li class="flex gap-2 text-foreground/90"><i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i><span>Written service agreements before supports start</span></li>
+ <li class="flex gap-2 text-foreground/90"><i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i><span>Item numbers matched to every delivered support</span></li>
+ <li class="flex gap-2 text-foreground/90"><i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i><span>Travel &amp; cancellations explained upfront</span></li>
+ <li class="flex gap-2 text-foreground/90"><i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i><span>Lower rates can be agreed where appropriate</span></li>
+ <li class="flex gap-2 text-foreground/90"><i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i><span>Free, no-obligation cost estimates available</span></li>
+ </ul>
+ </aside>
+ </div>
+ </section>
+
+ <!-- How we charge -->
+ <section id="how-we-charge" class="scroll-mt-36 border-y border-border bg-cream/40 py-16 md:py-20">
+ <div class="container-prose">
+ <div class="max-w-2xl">
+ <div class="text-xs uppercase tracking-[0.2em] text-accent">Our process</div>
+ <h2 class="mt-2 font-display text-3xl font-bold text-primary md:text-4xl">How Ruhil Care charges — in four clear steps.</h2>
+ <p class="mt-4 text-foreground/75">Every claim is mapped to the correct NDIS support item, billed at the right rate for the time and location, and shared with you in plain language.</p>
+ </div>
+ <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+ <div class="price-step-card">
+ <div class="price-step-card__num">1</div>
+ <h3 class="mt-4 font-display text-base font-bold text-primary">Match the item</h3>
+ <p class="mt-2 text-sm leading-relaxed text-foreground/75">We match each delivered support to the correct NDIS category from the Support Catalogue.</p>
+ </div>
+ <div class="price-step-card">
+ <div class="price-step-card__num">2</div>
+ <h3 class="mt-4 font-display text-base font-bold text-primary">Apply the limit</h3>
+ <p class="mt-2 text-sm leading-relaxed text-foreground/75">We bill at the applicable price limit for time of day, intensity level and location (standard, remote or very remote).</p>
+ </div>
+ <div class="price-step-card">
+ <div class="price-step-card__num">3</div>
+ <h3 class="mt-4 font-display text-base font-bold text-primary">Explain extras</h3>
+ <p class="mt-2 text-sm leading-relaxed text-foreground/75">Travel, cancellations and non-labour costs are only charged where the PAPL allows — and explained upfront.</p>
+ </div>
+ <div class="price-step-card">
+ <div class="price-step-card__num">4</div>
+ <h3 class="mt-4 font-display text-base font-bold text-primary">Share statements</h3>
+ <p class="mt-2 text-sm leading-relaxed text-foreground/75">You receive itemised statements so your plan manager, coordinator or family can review every claim.</p>
+ </div>
+ </div>
+
+ <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+ <div class="price-commit-card">
+ <span class="price-commit-card__icon"><i data-lucide="badge-check" class="h-5 w-5"></i></span>
+ <div>
+ <div class="font-display text-sm font-semibold text-primary">NDIS price limits only</div>
+ <p class="mt-1 text-sm text-foreground/65">We never charge above the NDIA maximum for each line item.</p>
+ </div>
+ </div>
+ <div class="price-commit-card">
+ <span class="price-commit-card__icon"><i data-lucide="file-text" class="h-5 w-5"></i></span>
+ <div>
+ <div class="font-display text-sm font-semibold text-primary">Written agreements</div>
+ <p class="mt-1 text-sm text-foreground/65">Every participant receives a clear service agreement before supports begin.</p>
+ </div>
+ </div>
+ <div class="price-commit-card">
+ <span class="price-commit-card__icon"><i data-lucide="bar-chart-3" class="h-5 w-5"></i></span>
+ <div>
+ <div class="font-display text-sm font-semibold text-primary">Monthly statements</div>
+ <p class="mt-1 text-sm text-foreground/65">Track hours, item numbers and plan usage in plain language.</p>
+ </div>
+ </div>
+ <div class="price-commit-card">
+ <span class="price-commit-card__icon"><i data-lucide="hand-coins" class="h-5 w-5"></i></span>
+ <div>
+ <div class="font-display text-sm font-semibold text-primary">Value for money</div>
+ <p class="mt-1 text-sm text-foreground/65">Providers and participants can agree on lower rates where appropriate.</p>
+ </div>
+ </div>
+ </div>
+ </div>
+ </section>
+
+ <!-- Ruhil services table -->
+ <section id="service-rates" class="scroll-mt-36 py-16 md:py-20">
+ <div class="container-prose">
+ <div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+ <div class="max-w-2xl">
+ <div class="text-xs uppercase tracking-[0.2em] text-accent">Ruhil Care supports</div>
+ <h2 class="mt-2 font-display text-3xl font-bold text-primary md:text-4xl">Common services &amp; price limits</h2>
+ <p class="mt-4 text-foreground/75">
+ These are the NDIS line items most often used for Ruhil Care services. Weekday daytime
+ rates apply Monday-Friday, 6:00 am-8:00 pm (national / MMM 1-5).
+ </p>
+ </div>
+ <a href="services.html" class="inline-flex w-fit shrink-0 items-center gap-2 text-sm font-semibold text-accent hover:gap-3">Explore all services <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+ </div>
+
+ <div class="price-table-wrap mt-8 rounded-2xl border border-border bg-card shadow-card">
+ <table class="price-table price-table--premium">
+ <thead>
+ <tr>
+ <th scope="col">Ruhil Care service</th>
+ <th scope="col">Unit</th>
+ <th scope="col">Max. price limit</th>
+ </tr>
+ </thead>
+ <tbody>
+ <tr>
+ <td><a href="services/ndis-personal-care.html" class="price-table__service-link">NDIS Personal Care</a></td>
+ <td>Hour</td>
+ <td class="price-table__amount">$70.23</td>
+ </tr>
+ <tr>
+ <td><a href="services/high-intensity-support.html" class="price-table__service-link">High-Intensity Personal Care</a></td>
+ <td>Hour</td>
+ <td class="price-table__amount">$75.98</td>
+ </tr>
+ <tr>
+ <td><a href="services/ndis-community-participation.html" class="price-table__service-link">NDIS Community Participation</a></td>
+ <td>Hour</td>
+ <td class="price-table__amount">$70.23</td>
+ </tr>
+ <tr>
+ <td><a href="services/community-participation.html" class="price-table__service-link">Community Participation (1:1)</a></td>
+ <td>Hour</td>
+ <td class="price-table__amount">$70.23</td>
+ </tr>
+ <tr>
+ <td><a href="services/home-care-support.html" class="price-table__service-link">Home Care / Domestic Assistance</a></td>
+ <td>Hour</td>
+ <td class="price-table__amount">$59.06</td>
+ </tr>
+ <tr>
+ <td><a href="services/group-home-sil.html" class="price-table__service-link">Group Home/ SIL (standard)</a></td>
+ <td>Hour</td>
+ <td class="price-table__amount">$70.23</td>
+ </tr>
+ <tr>
+ <td><a href="services/group-home-sil.html" class="price-table__service-link">Group Home/ SIL (high intensity)</a></td>
+ <td>Hour</td>
+ <td class="price-table__amount">$75.98</td>
+ </tr>
+ <tr>
+ <td><a href="services/short-term-accommodation.html" class="price-table__service-link">Short-Term Accommodation (1:1, weekday)</a></td>
+ <td>Day</td>
+ <td class="price-table__amount">$2,178.57</td>
+ </tr>
+ <tr>
+ <td><a href="services/nursing.html" class="price-table__service-link">Nursing supports</a></td>
+ <td>Hour</td>
+ <td class="price-table__amount">See PAPL</td>
+ </tr>
+ <tr>
+ <td>Provider travel (non-labour)</td>
+ <td>Km</td>
+ <td class="price-table__amount">$1.00</td>
+ </tr>
+ </tbody>
+ </table>
+ <p class="price-table-scroll-hint" aria-hidden="true"><i data-lucide="move-horizontal" class="h-4 w-4"></i> Swipe to see all columns</p>
+ </div>
+
+ <p class="mt-4 text-xs leading-relaxed text-foreground/55">
+ Source: NDIS Pricing Arrangements and Price Limits 2025-26 (effective 24 November 2025).
+ Remote (MMM 6) and very remote (MMM 7) loadings apply higher limits. Centre-based day
+ programs, nursing and complex supports may use additional billing categories — we confirm
+ the correct approach in your service agreement.
+ </p>
+ </div>
+ </section>
+
+ <!-- Time of day -->
+ <section id="time-rates" class="scroll-mt-36 border-y border-border bg-secondary/30 py-16 md:py-20">
+ <div class="container-prose">
+ <div class="max-w-2xl">
+ <div class="text-xs uppercase tracking-[0.2em] text-accent">When supports happen</div>
+ <h2 class="mt-2 font-display text-3xl font-bold text-primary md:text-4xl">Rates by time of day</h2>
+ <p class="mt-4 text-foreground/75">
+ NDIS price limits increase for evenings, nights, weekends and public holidays. The same
+ support worker delivering care across a shift boundary is billed at the higher applicable
+ rate for the entire shift, per PAPL rules.
+ </p>
+ </div>
+
+ <div class="price-rate-grid mt-10">
+ <article class="price-rate-card">
+ <div class="price-rate-card__period">Weekday daytime</div>
+ <span class="price-rate-card__badge">Mon-Fri · 6 am-8 pm</span>
+ <div class="price-rate-card__prices">
+ <div class="price-rate-card__price-row">
+ <span class="price-rate-card__price-label">Standard</span>
+ <span class="price-rate-card__price-value">$70.23 / hr</span>
+ </div>
+ <div class="price-rate-card__price-row">
+ <span class="price-rate-card__price-label">High intensity</span>
+ <span class="price-rate-card__price-value">$75.98 / hr</span>
+ </div>
+ </div>
+ </article>
+ <article class="price-rate-card">
+ <div class="price-rate-card__period">Weekday evening</div>
+ <span class="price-rate-card__badge">Mon-Fri · 8 pm-midnight</span>
+ <div class="price-rate-card__prices">
+ <div class="price-rate-card__price-row">
+ <span class="price-rate-card__price-label">Standard</span>
+ <span class="price-rate-card__price-value">$77.38 / hr</span>
+ </div>
+ <div class="price-rate-card__price-row">
+ <span class="price-rate-card__price-label">High intensity</span>
+ <span class="price-rate-card__price-value">$83.72 / hr</span>
+ </div>
+ </div>
+ </article>
+ <article class="price-rate-card">
+ <div class="price-rate-card__period">Weekday night</div>
+ <span class="price-rate-card__badge">Mon-Fri · midnight-6 am</span>
+ <div class="price-rate-card__prices">
+ <div class="price-rate-card__price-row">
+ <span class="price-rate-card__price-label">Standard</span>
+ <span class="price-rate-card__price-value">$78.81 / hr</span>
+ </div>
+ <div class="price-rate-card__price-row">
+ <span class="price-rate-card__price-label">High intensity</span>
+ <span class="price-rate-card__price-value">$85.27 / hr</span>
+ </div>
+ </div>
+ </article>
+ <article class="price-rate-card price-rate-card--peak">
+ <div class="price-rate-card__period">Saturday</div>
+ <span class="price-rate-card__badge">Peak rate</span>
+ <div class="price-rate-card__prices">
+ <div class="price-rate-card__price-row">
+ <span class="price-rate-card__price-label">Standard</span>
+ <span class="price-rate-card__price-value">$98.83 / hr</span>
+ </div>
+ <div class="price-rate-card__price-row">
+ <span class="price-rate-card__price-label">High intensity</span>
+ <span class="price-rate-card__price-value">$106.93 / hr</span>
+ </div>
+ </div>
+ </article>
+ <article class="price-rate-card price-rate-card--peak">
+ <div class="price-rate-card__period">Sunday</div>
+ <span class="price-rate-card__badge">Peak rate</span>
+ <div class="price-rate-card__prices">
+ <div class="price-rate-card__price-row">
+ <span class="price-rate-card__price-label">Standard</span>
+ <span class="price-rate-card__price-value">$127.43 / hr</span>
+ </div>
+ <div class="price-rate-card__price-row">
+ <span class="price-rate-card__price-label">High intensity</span>
+ <span class="price-rate-card__price-value">$137.87 / hr</span>
+ </div>
+ </div>
+ </article>
+ <article class="price-rate-card price-rate-card--peak">
+ <div class="price-rate-card__period">Public holiday</div>
+ <span class="price-rate-card__badge">Peak rate</span>
+ <div class="price-rate-card__prices">
+ <div class="price-rate-card__price-row">
+ <span class="price-rate-card__price-label">Standard</span>
+ <span class="price-rate-card__price-value">$156.03 / hr</span>
+ </div>
+ <div class="price-rate-card__price-row">
+ <span class="price-rate-card__price-label">High intensity</span>
+ <span class="price-rate-card__price-value">$168.81 / hr</span>
+ </div>
+ </div>
+ </article>
+ </div>
+
+ <p class="mt-6 text-sm text-foreground/60">
+ Standard and high-intensity personal care, plus community participation, each have
+ dedicated rate tiers in the NDIS price guide. Rates shown are weekday daytime limits
+ for national / MMM 1-5 areas.
+ </p>
+ </div>
+ </section>
+
+ <!-- Additional info -->
+ <section class="container-prose py-16 md:py-20">
+ <div class="text-xs uppercase tracking-[0.2em] text-accent">Good to know</div>
+ <h2 class="mt-2 font-display text-3xl font-bold text-primary md:text-4xl">Pricing details that matter</h2>
+ <div class="mt-10 grid gap-5 sm:grid-cols-2">
+ <div class="price-info-card">
+ <div class="price-info-card__icon"><i data-lucide="map-pin" class="h-5 w-5"></i></div>
+ <h3 class="mt-4 font-display text-lg font-semibold text-primary">Remote &amp; very remote loadings</h3>
+ <p class="mt-2 text-sm leading-relaxed text-foreground/75">
+ Participants in Modified Monash Model (MMM) 6 or 7 areas have higher price limits — typically
+ 40% and 50% above standard rates respectively. Ruhil Care primarily supports participants
+ across metropolitan and regional NSW; contact us to confirm rates for your location.
+ </p>
+ </div>
+ <div class="price-info-card">
+ <div class="price-info-card__icon"><i data-lucide="car" class="h-5 w-5"></i></div>
+ <h3 class="mt-4 font-display text-lg font-semibold text-primary">Travel &amp; cancellations</h3>
+ <p class="mt-2 text-sm leading-relaxed text-foreground/75">
+ Worker travel time and non-labour costs (e.g. vehicle kilometres at $1.00/km) are only
+ charged when permitted under the PAPL and agreed in your service agreement. We ask for
+ at least 24 hours' notice for cancellations where possible, in line with NDIS short-notice
+ cancellation rules.
+ </p>
+ </div>
+ <div class="price-info-card">
+ <div class="price-info-card__icon"><i data-lucide="book-open" class="h-5 w-5"></i></div>
+ <h3 class="mt-4 font-display text-lg font-semibold text-primary">Support Catalogue</h3>
+ <p class="mt-2 text-sm leading-relaxed text-foreground/75">
+ Every NDIS support has a unique item number, unit of measure and claim type listed in the
+ Support Catalogue. Your plan manager or our team can help you understand which items your
+ plan funding covers.
+ </p>
+ <a href="https://www.ndis.gov.au/providers/pricing-and-payments/pricing/what-support-catalogue" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-accent hover:gap-2">
+ What is the Support Catalogue? <i data-lucide="external-link" class="h-3.5 w-3.5"></i>
+ </a>
+ </div>
+ <div class="price-info-card">
+ <div class="price-info-card__icon"><i data-lucide="shield-alert" class="h-5 w-5"></i></div>
+ <h3 class="mt-4 font-display text-lg font-semibold text-primary">Important disclaimer</h3>
+ <p class="mt-2 text-sm leading-relaxed text-foreground/75">
+ This page is a summary for Ruhil Care participants and families. It is not a substitute
+ for the official NDIS Pricing Arrangements and Price Limits. Rates may change when the
+ NDIA updates the PAPL. Always refer to
+ <a href="https://www.ndis.gov.au/providers/pricing-and-payments/pricing/pricing-arrangements-and-price-limits" target="_blank" rel="noopener noreferrer" class="font-semibold text-accent hover:underline">ndis.gov.au</a>
+ for the current authoritative document.
+ </p>
+ </div>
+ </div>
+ </section>
+
+ <!-- Official resources -->
+ <section id="resources" class="scroll-mt-36 border-t border-border bg-cream/40 py-16 md:py-20">
+ <div class="container-prose">
+ <div class="text-xs uppercase tracking-[0.2em] text-accent">Official resources</div>
+ <h2 class="mt-2 font-display text-3xl font-bold text-primary md:text-4xl">Download from the NDIA</h2>
+ <p class="mt-4 max-w-2xl text-foreground/75">
+ The NDIA publishes the full PAPL, Support Catalogue and supporting addendums. These documents
+ contain every rule, item number and price limit in detail.
+ </p>
+ <ul class="mt-10 grid gap-4 sm:grid-cols-2">
+ <li>
+ <a href="https://www.ndis.gov.au/providers/pricing-and-payments/pricing/pricing-arrangements-and-price-limits" target="_blank" rel="noopener noreferrer" class="price-resource-card group">
+ <span class="price-resource-card__icon"><i data-lucide="file-down" class="h-5 w-5"></i></span>
+ <span>
+ <span class="font-display font-semibold text-primary group-hover:text-accent">PAPL 2025-26</span>
+ <span class="mt-1 block text-sm text-foreground/65">Pricing arrangements &amp; price limits (PDF / DOCX)</span>
+ </span>
+ </a>
+ </li>
+ <li>
+ <a href="https://www.ndis.gov.au/providers/pricing-and-payments/pricing/what-support-catalogue" target="_blank" rel="noopener noreferrer" class="price-resource-card group">
+ <span class="price-resource-card__icon"><i data-lucide="list" class="h-5 w-5"></i></span>
+ <span>
+ <span class="font-display font-semibold text-primary group-hover:text-accent">Support Catalogue</span>
+ <span class="mt-1 block text-sm text-foreground/65">All support items, units and claim types</span>
+ </span>
+ </a>
+ </li>
+ <li>
+ <a href="https://www.ndis.gov.au/participants/using-your-funding/ndis-support-budgets/what-are-ndis-support-budgets" target="_blank" rel="noopener noreferrer" class="price-resource-card group">
+ <span class="price-resource-card__icon"><i data-lucide="wallet" class="h-5 w-5"></i></span>
+ <span>
+ <span class="font-display font-semibold text-primary group-hover:text-accent">NDIS support budgets</span>
+ <span class="mt-1 block text-sm text-foreground/65">How Core, Capacity and Capital funding works</span>
+ </span>
+ </a>
+ </li>
+ <li>
+ <a href="https://www.ndis.gov.au/providers/pricing-and-payments/pricing-archive" target="_blank" rel="noopener noreferrer" class="price-resource-card group">
+ <span class="price-resource-card__icon"><i data-lucide="archive" class="h-5 w-5"></i></span>
+ <span>
+ <span class="font-display font-semibold text-primary group-hover:text-accent">Pricing archive</span>
+ <span class="mt-1 block text-sm text-foreground/65">Previous years' pricing arrangements</span>
+ </span>
+ </a>
+ </li>
+ </ul>
+ </div>
+ </section>
+
+ <!-- FAQ -->
+ <section class="border-y border-border bg-secondary/30 py-16 md:py-20">
+ <div class="container-prose">
+ <div class="text-xs uppercase tracking-[0.2em] text-accent">Common questions</div>
+ <h2 class="mt-2 font-display text-3xl font-bold text-primary md:text-4xl">Pricing FAQs</h2>
+ <div class="mt-8 max-w-3xl space-y-3">
+ <details class="group rounded-2xl border border-border bg-card p-5 shadow-sm">
+ <summary class="flex cursor-pointer items-start justify-between gap-4 font-display text-base font-semibold text-primary md:text-lg">
+ <span>Does Ruhil Care charge above the NDIS price limit?</span>
+ <span class="mt-1 text-accent transition-transform group-open:rotate-45">+</span>
+ </summary>
+ <p class="mt-3 text-sm leading-relaxed text-foreground/75">No. As a registered provider we charge at or below the NDIA price limit for each support item. We do not add hidden mark-ups or admin fees on top of NDIS rates.</p>
+ </details>
+ <details class="group rounded-2xl border border-border bg-card p-5 shadow-sm">
+ <summary class="flex cursor-pointer items-start justify-between gap-4 font-display text-base font-semibold text-primary md:text-lg">
+ <span>Can I negotiate a lower price?</span>
+ <span class="mt-1 text-accent transition-transform group-open:rotate-45">+</span>
+ </summary>
+ <p class="mt-3 text-sm leading-relaxed text-foreground/75">Yes. The PAPL sets maximum limits — providers and participants can agree on lower rates. Talk to our team if you would like to discuss pricing for your specific supports.</p>
+ </details>
+ <details class="group rounded-2xl border border-border bg-card p-5 shadow-sm">
+ <summary class="flex cursor-pointer items-start justify-between gap-4 font-display text-base font-semibold text-primary md:text-lg">
+ <span>Why do weekend rates cost more?</span>
+ <span class="mt-1 text-accent transition-transform group-open:rotate-45">+</span>
+ </summary>
+ <p class="mt-3 text-sm leading-relaxed text-foreground/75">The NDIA sets higher price limits for evenings, nights, Saturdays, Sundays and public holidays to reflect penalty rates and the cost of delivering supports outside standard hours. These are national rules, not Ruhil Care surcharges.</p>
+ </details>
+ <details class="group rounded-2xl border border-border bg-card p-5 shadow-sm">
+ <summary class="flex cursor-pointer items-start justify-between gap-4 font-display text-base font-semibold text-primary md:text-lg">
+ <span>How do I know which item number applies to my support?</span>
+ <span class="mt-1 text-accent transition-transform group-open:rotate-45">+</span>
+ </summary>
+ <p class="mt-3 text-sm leading-relaxed text-foreground/75">We confirm the correct item number in your service agreement before supports start. It depends on the type of support, time of day, intensity level and whether travel or group ratios apply. Your plan manager can also verify claims against your plan.</p>
+ </details>
+ </div>
+ </div>
+ </section>
+
+ <!-- CTA -->
+ <section class="bg-primary">
+ <div class="container-prose py-16 text-primary-foreground">
+ <div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+ <div>
+ <h2 class="font-display text-3xl font-bold text-white md:text-4xl">Want a personalised cost estimate?</h2>
+ <p class="mt-2 max-w-xl text-primary-foreground/85">Share your goals and plan details — we'll map supports to the right item numbers and show you how funding could be used. Free, no obligation.</p>
+ </div>
+ <div class="flex flex-wrap gap-3">
+ <a href="register-interest.html" class="inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-semibold text-accent-foreground hover:bg-accent/90">
+ Register your interest <i data-lucide="arrow-right" class="h-4 w-4"></i>
+ </a>
+ <a href="tel:1300011500" class="inline-flex items-center gap-2 rounded-full border border-primary-foreground/30 bg-primary-foreground/10 px-6 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary-foreground/20">
+ <i data-lucide="phone" class="h-4 w-4"></i> 1300 011 500
+ </a>
+ </div>
+ </div>
+ </div>
+ </section>
+
+ </main>
+
+ <footer id="site-footer" class="site-footer"></footer>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+ <script src="../assets/js/site-header.js"></script>
+ <script src="../assets/js/site-footer.js"></script>
+ <script src="../assets/js/site-leads.js"></script> <script src="../assets/js/site-seo-data.js"></script>
+ <script src="../assets/js/site-seo.js"></script>
+ <script src="../assets/js/site-widgets.js"></script>
+
+ <script src="../assets/js/main.js"></script>
+</body>
+</html>

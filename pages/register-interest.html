@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link rel="icon" href="../assets/favicon.png" type="image/png">
+ <link rel="apple-touch-icon" href="../assets/favicon.png">
+
+ <title>Register Interest — Ruhil Care</title>
+ <meta name="description" content="Register your interest with Ruhil Care and our team will be in touch to discuss the right NDIS supports for you.">
+ <link rel="canonical" href="register-interest.html">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="../assets/css/custom.css">
+ <script src="https://cdn.tailwindcss.com"></script>
+ <script>
+ tailwind.config = {
+ theme: {
+ extend: {
+ colors: {
+ background: 'oklch(1 0 0)', foreground: 'oklch(0.18 0.06 255)',
+ primary: 'oklch(0.22 0.14 255)', 'primary-foreground': 'oklch(1 0 0)',
+ secondary: 'oklch(0.93 0.03 255)', muted: 'oklch(0.94 0.02 255)',
+ 'muted-foreground': 'oklch(0.50 0.04 255)', accent: 'oklch(0.66 0.22 40)',
+ 'accent-foreground': 'oklch(1 0 0)', border: 'oklch(0.88 0.02 255)',
+ cream: 'oklch(0.96 0.015 250)', card: 'oklch(1 0 0)',
+ },
+ fontFamily: { display: ['Manrope', 'system-ui', 'sans-serif'], sans: ['Manrope', 'system-ui', 'sans-serif'] },
+ },
+ },
+ };
+ </script>
+</head>
+<body class="flex min-h-screen flex-col">
+
+ <header id="site-header"></header>
+
+ <main class="flex-1 page-transition-in">
+
+ <section class="relative w-full overflow-hidden bg-black md:aspect-[16/7]">
+ <img src="../assets/images/hero-care.jpg" alt="Ruhil Care support team welcoming a participant" width="1920" height="840" class="absolute inset-0 h-full w-full object-cover object-center">
+ <div class="absolute inset-0 bg-black/50"></div>
+ <div class="container-prose relative py-12 sm:py-16 md:absolute md:inset-0 md:flex md:flex-col md:justify-center md:py-0">
+ <div class="text-xs uppercase tracking-[0.2em] text-accent">Register Interest</div>
+ <h1 class="mt-3 max-w-3xl font-display text-3xl leading-[1.1] text-white sm:text-4xl md:text-5xl lg:text-6xl">Let's start a conversation.</h1>
+ <p class="mt-5 max-w-2xl text-base text-white/85 md:text-lg">Tell us a little about yourself and the supports you're looking for. A friendly team member will be in touch within one business day.</p>
+ </div>
+ </section>
+
+ <section id="register-interest" class="container-prose scroll-mt-28 grid items-start gap-10 py-16 lg:grid-cols-[2fr_1fr] lg:items-stretch">
+ <form id="register-interest-form" class="rounded-3xl border border-border bg-card p-8 shadow-card" novalidate>
+ <div id="register-success" class="hidden flex flex-col items-center py-12 text-center">
+ <i data-lucide="check-circle-2" class="h-12 w-12 text-accent"></i>
+ <h2 class="mt-4 text-2xl text-primary">Thanks for reaching out</h2>
+ <p class="mt-2 max-w-sm text-muted-foreground">We've received your details. A Ruhil Care team member will be in touch within one business day.</p>
+ </div>
+ <div id="register-fields" class="grid gap-5 sm:grid-cols-2">
+ <label class="block">
+ <span class="text-sm font-medium">Full name *</span>
+ <div class="mt-2"><input class="field" type="text" name="name" maxlength="100" autocomplete="name"></div>
+ <span data-error="name" class="mt-1 hidden block text-xs" style="color: var(--destructive)"></span>
+ </label>
+ <label class="block">
+ <span class="text-sm font-medium">Phone *</span>
+ <div class="mt-2"><input class="field" type="tel" name="phone" maxlength="30" autocomplete="tel"></div>
+ <span data-error="phone" class="mt-1 hidden block text-xs" style="color: var(--destructive)"></span>
+ </label>
+ <label class="block sm:col-span-2">
+ <span class="text-sm font-medium">Email *</span>
+ <div class="mt-2"><input class="field" type="email" name="email" maxlength="255" autocomplete="email"></div>
+ <span data-error="email" class="mt-1 hidden block text-xs" style="color: var(--destructive)"></span>
+ </label>
+ <label class="block">
+ <span class="text-sm font-medium">Suburb / postcode</span>
+ <div class="mt-2"><input class="field" type="text" name="suburb" maxlength="80" autocomplete="address-level2"></div>
+ </label>
+ <label class="block">
+ <span class="text-sm font-medium">NDIS participant</span>
+ <div class="mt-2">
+ <select class="field" name="ndisParticipant">
+ <option value="Yes">Yes</option>
+ <option value="No">No</option>
+ <option value="Not sure">Not sure</option>
+ </select>
+ </div>
+ </label>
+ <label class="block sm:col-span-2">
+ <span class="text-sm font-medium">Service you're interested in</span>
+ <div class="mt-2">
+ <select id="service-select" class="field" name="service">
+ <option value="">Select a service…</option>
+ <option value="group-home-sil">Group Home/ SIL</option>
+ <option value="center-base-day-program">Center Based Day Program</option>
+ <option value="home-care-support">Home Care Support</option>
+ <option value="short-term-accommodation">Short-Term Accommodation</option>
+ <option value="community-participation">Community Participation</option>
+ <option value="nursing">Nursing</option>
+ <option value="ndis-life-skills">NDIS Life Skills and Development</option>
+ <option value="ndis-community-participation">NDIS Community Participation</option>
+ <option value="ndis-personal-care">NDIS Personal Care</option>
+ <option value="high-intensity-support">High-Intensity Support</option>
+ </select>
+ </div>
+ </label>
+ <label class="block sm:col-span-2">
+ <span class="text-sm font-medium">Tell us about your needs</span>
+ <div class="mt-2"><textarea rows="5" class="field" name="message" placeholder="A little context helps us prepare for our call." maxlength="2000"></textarea></div>
+ </label>
+ <div class="sm:col-span-2">
+ <button type="submit" id="register-submit" class="rounded-full bg-accent px-6 py-3 text-sm font-medium text-accent-foreground disabled:opacity-60">Submit enquiry</button>
+ </div>
+ </div>
+ </form>
+
+ <aside class="flex h-full flex-col gap-6">
+ <div class="rounded-3xl bg-secondary/60 p-8">
+ <h2 class="font-display text-2xl text-primary">Prefer to talk?</h2>
+ <ul class="mt-5 space-y-4 text-sm">
+ <li class="flex gap-3"><i data-lucide="phone" class="h-5 w-5 shrink-0 text-accent"></i><a href="tel:1300011500" class="hover:text-accent">1300 011 500</a></li>
+ <li class="flex gap-3"><i data-lucide="mail" class="h-5 w-5 shrink-0 text-accent"></i><a href="mailto:info@ruhilcare.com.au" class="hover:text-accent">info@ruhilcare.com.au</a></li>
+ <li class="flex gap-3"><i data-lucide="map-pin" class="mt-0.5 h-5 w-5 shrink-0 text-accent"></i><span>225-231 Wallgrove Road, Cecil Park, NSW 2178</span></li>
+ </ul>
+ <p class="mt-6 text-xs text-muted-foreground">Office hours: Mon-Fri 9am-5pm. Care is available 7 days.</p>
+ </div>
+ <div class="min-h-[260px] flex-1 overflow-hidden rounded-3xl border border-border bg-card shadow-card lg:min-h-[320px]">
+ <iframe
+ title="Map of Ruhil Care — 225-231 Wallgrove Road, Cecil Park, NSW 2178"
+ src="https://www.google.com/maps?q=225-231%20Wallgrove%20Road%2C%20Cecil%20Park%2C%20NSW%202178&amp;output=embed"
+ class="h-full min-h-[260px] w-full lg:min-h-[320px]"
+ loading="lazy"
+ referrerpolicy="no-referrer-when-downgrade"
+ ></iframe>
+ </div>
+ </aside>
+ </section>
+
+ </main>
+
+ <footer id="site-footer" class="site-footer"></footer>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+ <script src="../assets/js/site-header.js"></script>
+ <script src="../assets/js/site-footer.js"></script>
+ <script src="../assets/js/site-leads.js"></script> <script src="../assets/js/site-seo-data.js"></script>
+ <script src="../assets/js/site-seo.js"></script>
+ <script src="../assets/js/site-widgets.js"></script>
+
+ <script src="../assets/js/main.js"></script>
+ <script src="../assets/js/register-interest.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ruhilcare.com.au/sitemap.xml
+
+# Ruhil Care — Registered NDIS Provider NSW
+# https://ruhilcare.com.au

@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link rel="icon" href="../assets/favicon.png" type="image/png">
+ <link rel="apple-touch-icon" href="../assets/favicon.png">
+
+ <title>Core Supports — Ruhil Care</title>
+ <meta name="description" content="NDIS Core Supports at Ruhil Care — life skills, personal care, community participation, high-intensity support, domestic tasks and transport across Greater Western Sydney.">
+ <link rel="canonical" href="core-supports.html">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="../assets/css/custom.css">
+ <script src="https://cdn.tailwindcss.com"></script>
+ <script>
+ tailwind.config = {
+ theme: {
+ extend: {
+ colors: {
+ background: 'oklch(1 0 0)', foreground: 'oklch(0.18 0.06 255)',
+ primary: 'oklch(0.22 0.14 255)', 'primary-foreground': 'oklch(1 0 0)',
+ secondary: 'oklch(0.93 0.03 255)', muted: 'oklch(0.94 0.02 255)',
+ 'muted-foreground': 'oklch(0.50 0.04 255)', accent: 'oklch(0.66 0.22 40)',
+ 'accent-foreground': 'oklch(1 0 0)', border: 'oklch(0.88 0.02 255)',
+ cream: 'oklch(0.96 0.015 250)', sage: 'oklch(0.60 0.08 255)',
+ card: 'oklch(1 0 0)',
+ },
+ fontFamily: { display: ['Manrope', 'system-ui', 'sans-serif'], sans: ['Manrope', 'system-ui', 'sans-serif'] },
+ },
+ },
+ };
+ </script>
+</head>
+<body class="core-supports-page flex min-h-screen flex-col">
+
+ <header id="site-header"></header>
+
+ <main class="flex-1 page-transition-in">
+
+ <!-- Hero -->
+ <section class="core-hero relative min-h-[420px] overflow-hidden md:min-h-[480px]">
+ <img src="../assets/images/core-personal-care.jpg" alt="" class="absolute inset-0 h-full w-full object-cover object-center" width="1920" height="1080">
+ <div class="absolute inset-0 bg-gradient-to-r from-black/85 via-black/70 to-black/35"></div>
+ <div class="core-hero__content container-prose flex min-h-[420px] flex-col justify-center py-16 md:min-h-[480px] md:py-20">
+ <div class="max-w-2xl">
+ <div class="inline-flex items-center gap-2 rounded-full border border-white/25 bg-black/25 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-white backdrop-blur">
+ <i data-lucide="layers" class="h-3.5 w-3.5 text-white"></i> NDIS Core Supports
+ </div>
+ <h1 class="mt-5 font-display text-4xl font-bold leading-[1.08] text-white sm:text-5xl md:text-6xl">
+ The everyday supports that make a <span class="text-white">real difference.</span>
+ </h1>
+ <p class="mt-5 max-w-xl text-base leading-relaxed text-white md:text-lg">Core Supports are the funded items in your NDIS plan that help with everyday living — personal care, community access, life skills, transport and complex daily needs — delivered by one team that knows you.</p>
+ <div class="mt-8 flex flex-wrap gap-3">
+ <a href="#our-core-supports" class="inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-semibold text-accent-foreground shadow-lg transition hover:-translate-y-0.5 hover:bg-accent/90">
+ Explore our supports <i data-lucide="arrow-down" class="h-4 w-4"></i>
+ </a>
+ <a href="register-interest.html" class="inline-flex items-center gap-2 rounded-full border border-white/35 bg-white/10 px-6 py-3 text-sm font-semibold text-white backdrop-blur transition hover:bg-white/20">
+ Register interest <i data-lucide="arrow-right" class="h-4 w-4"></i>
+ </a>
+ <a href="tel:1300011500" class="inline-flex items-center gap-2 rounded-full border border-white/35 bg-black/20 px-6 py-3 text-sm font-semibold text-white backdrop-blur transition hover:bg-black/35">
+ <i data-lucide="phone" class="h-4 w-4"></i> 1300 011 500
+ </a>
+ </div>
+ </div>
+ </div>
+ </section>
+
+ <!-- Trust strip -->
+ <div class="core-trust-strip">
+ <div class="container-prose trust-strip-4col grid grid-cols-4 gap-2 py-6 sm:gap-4 sm:py-8">
+ <div class="services-trust-stat">
+ <div class="services-trust-stat__value">4</div>
+ <div class="services-trust-stat__label">Core support streams</div>
+ </div>
+ <div class="services-trust-stat">
+ <div class="services-trust-stat__value">1:1</div>
+ <div class="services-trust-stat__label">Matched workers</div>
+ </div>
+ <div class="services-trust-stat">
+ <div class="services-trust-stat__value">7 days</div>
+ <div class="services-trust-stat__label">Flexible scheduling</div>
+ </div>
+ <div class="services-trust-stat">
+ <div class="services-trust-stat__value">NSW</div>
+ <div class="services-trust-stat__label">Greater Western Sydney</div>
+ </div>
+ </div>
+ </div>
+<!-- What are Core Supports -->
+ <section class="container-prose py-16 md:py-20">
+ <div class="grid gap-12 lg:grid-cols-3">
+ <div class="lg:col-span-2 space-y-5">
+ <div class="text-xs uppercase tracking-[0.2em] text-accent">Understanding your plan</div>
+ <h2 class="font-display text-3xl font-bold text-primary md:text-4xl">What are NDIS Core Supports?</h2>
+ <p class="text-lg leading-relaxed text-foreground/80">Core Supports are one of three main budgets in an NDIS plan (alongside Capacity Building and Capital). They fund the practical, day-to-day help that keeps life moving — the supports you rely on every week, not just occasionally.</p>
+ <p class="text-foreground/75">At Ruhil Care, Core Supports are delivered person-centred: your goals, routines, culture and preferences shape every visit. Whether you need help getting ready in the morning, building confidence in the community, learning life skills or managing complex health needs, we match the right workers and coordinate care so your plan stretches further.</p>
+ <p class="text-foreground/75">Many participants combine two or three Core support types — for example personal care on weekday mornings, community participation on weekends and life-skills coaching to build independence over time.</p>
+ </div>
+ <aside class="services-glance p-7 lg:p-8">
+ <h3 class="font-display text-xl font-bold text-primary">At a glance</h3>
+ <ul class="mt-5 space-y-3 text-sm">
+ <li class="flex gap-2 text-foreground/85"><i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i><span>Registered NDIS provider</span></li>
+ <li class="flex gap-2 text-foreground/85"><i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i><span>NDIA, plan-managed &amp; self-managed welcome</span></li>
+ <li class="flex gap-2 text-foreground/85"><i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i><span>Multicultural &amp; multilingual team</span></li>
+ <li class="flex gap-2 text-foreground/85"><i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i><span>Free, no-obligation consultation</span></li>
+ <li class="flex gap-2 text-foreground/85"><i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i><span>Supports can often start in 7-14 days</span></li>
+ <li class="flex gap-2 text-foreground/85"><i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i><span>No lock-in contracts</span></li>
+ </ul>
+ <a href="ndis.html" class="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-accent hover:underline">Learn more about NDIS <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+ </aside>
+ </div>
+
+ <!-- NDIS budget categories -->
+ <div class="mt-14">
+ <h3 class="font-display text-xl font-bold text-primary md:text-2xl">Core Supports budget categories</h3>
+ <p class="mt-2 max-w-2xl text-sm text-foreground/65">Your NDIS plan may include one or more of these Core support categories. We help you understand what's funded and how to use it effectively.</p>
+ <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+ <div class="core-budget-card">
+ <div class="core-budget-card__icon"><i data-lucide="heart-handshake" class="h-5 w-5"></i></div>
+ <h4 class="mt-3 font-display text-sm font-bold text-primary">Assistance with Daily Life</h4>
+ <p class="mt-1.5 text-xs leading-relaxed text-foreground/65">Personal care, domestic tasks, meal prep and high-intensity daily activities.</p>
+ </div>
+ <div class="core-budget-card">
+ <div class="core-budget-card__icon"><i data-lucide="users" class="h-5 w-5"></i></div>
+ <h4 class="mt-3 font-display text-sm font-bold text-primary">Social &amp; Community Participation</h4>
+ <p class="mt-1.5 text-xs leading-relaxed text-foreground/65">Getting out, joining activities, building friendships and community connection.</p>
+ </div>
+ <div class="core-budget-card">
+ <div class="core-budget-card__icon"><i data-lucide="car" class="h-5 w-5"></i></div>
+ <h4 class="mt-3 font-display text-sm font-bold text-primary">Transport</h4>
+ <p class="mt-1.5 text-xs leading-relaxed text-foreground/65">Door-to-door travel to appointments, programs and community outings.</p>
+ </div>
+ <div class="core-budget-card">
+ <div class="core-budget-card__icon"><i data-lucide="home" class="h-5 w-5"></i></div>
+ <h4 class="mt-3 font-display text-sm font-bold text-primary">Assistance with Daily Life Tasks in a Group</h4>
+ <p class="mt-1.5 text-xs leading-relaxed text-foreground/65">Shared supports in group settings such as day programs and center based activities.</p>
+ </div>
+ </div>
+ </div>
+ </section>
+
+ <!-- Our Core Supports -->
+ <section id="our-core-supports" class="scroll-mt-36 border-y border-border bg-cream/40 py-16 md:py-20">
+ <div class="container-prose">
+ <div class="max-w-2xl">
+ <div class="text-xs uppercase tracking-[0.2em] text-accent">Our services</div>
+ <h2 class="mt-2 font-display text-3xl font-bold text-primary md:text-4xl">Core Supports delivered by Ruhil Care</h2>
+ <p class="mt-4 text-foreground/70">Four specialist streams — each with its own detail page covering eligibility, what's included, outcomes and how to get started.</p>
+ </div>
+ <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+ <a href="services/ndis-life-skills.html" id="ndis-life-skills" class="core-support-card scroll-mt-36 group">
+ <div class="core-support-card__media">
+ <img src="../assets/images/day-program-cooking.jpg" alt="NDIS Life Skills and Development" loading="lazy">
+ <span class="core-support-card__badge">Capacity Building</span>
+ </div>
+ <div class="core-support-card__body">
+ <h3 class="core-support-card__title">NDIS Life Skills and Development</h3>
+ <p class="core-support-card__desc">Build everyday independence — cooking, budgeting, travel training, routines and digital skills — practised in real settings at your pace.</p>
+ <ul class="core-support-card__list">
+ <li><i data-lucide="check"></i> 1:1 coaching aligned to NDIS goals</li>
+ <li><i data-lucide="check"></i> Kitchen, shops, bus &amp; bank practice</li>
+ <li><i data-lucide="check"></i> Progress reported for plan reviews</li>
+ </ul>
+ <span class="core-support-card__link">Full service details <i data-lucide="arrow-right" class="h-4 w-4"></i></span>
+ </div>
+ </a>
+ <a href="services/ndis-community-participation.html" id="ndis-community-participation" class="core-support-card scroll-mt-36 group">
+ <div class="core-support-card__media">
+ <img src="../assets/images/community.jpg" alt="NDIS Community Participation" loading="lazy">
+ <span class="core-support-card__badge">Core — Community</span>
+ </div>
+ <div class="core-support-card__body">
+ <h3 class="core-support-card__title">NDIS Community Participation</h3>
+ <p class="core-support-card__desc">Join social, recreational, cultural and educational activities — in groups or 1:1 — with door-to-door support across Greater Western Sydney.</p>
+ <ul class="core-support-card__list">
+ <li><i data-lucide="check"></i> Outings planned around your interests</li>
+ <li><i data-lucide="check"></i> Sensory-friendly options available</li>
+ <li><i data-lucide="check"></i> Family &amp; friends welcome to join</li>
+ </ul>
+ <span class="core-support-card__link">Full service details <i data-lucide="arrow-right" class="h-4 w-4"></i></span>
+ </div>
+ </a>
+ <a href="services/ndis-personal-care.html" id="ndis-personal-care" class="core-support-card scroll-mt-36 group">
+ <div class="core-support-card__media">
+ <img src="../assets/images/personal-care.jpg" alt="NDIS Personal Care" loading="lazy">
+ <span class="core-support-card__badge">Core — Daily Life</span>
+ </div>
+ <div class="core-support-card__body">
+ <h3 class="core-support-card__title">NDIS Personal Care</h3>
+ <p class="core-support-card__desc">Respectful, dignified help with showering, dressing, grooming, toileting, mobility and meal support — at home or in the community.</p>
+ <ul class="core-support-card__list">
+ <li><i data-lucide="check"></i> Consistent, matched support workers</li>
+ <li><i data-lucide="check"></i> Available 7 days including overnight</li>
+ <li><i data-lucide="check"></i> Coordinated with nursing where needed</li>
+ </ul>
+ <span class="core-support-card__link">Full service details <i data-lucide="arrow-right" class="h-4 w-4"></i></span>
+ </div>
+ </a>
+ <a href="services/high-intensity-support.html" id="high-intensity-support" class="core-support-card scroll-mt-36 group">
+ <div class="core-support-card__media">
+ <img src="../assets/images/nursing.jpg" alt="High-Intensity Support" loading="lazy">
+ <span class="core-support-card__badge">Core — High Intensity</span>
+ </div>
+ <div class="core-support-card__body">
+ <h3 class="core-support-card__title">High-Intensity Support</h3>
+ <p class="core-support-card__desc">Clinically-informed care for complex needs — bowel care, enteral feeding, seizures, tracheostomy, ventilation and diabetes management.</p>
+ <ul class="core-support-card__list">
+ <li><i data-lucide="check"></i> NDIS High-Intensity trained workers</li>
+ <li><i data-lucide="check"></i> Registered Nurse oversight</li>
+ <li><i data-lucide="check"></i> 24/7 availability in-home or SIL</li>
+ </ul>
+ <span class="core-support-card__link">Full service details <i data-lucide="arrow-right" class="h-4 w-4"></i></span>
+ </div>
+ </a>
+ </div>
+ </div>
+ </section>
+
+ <!-- What we help with -->
+ <section class="container-prose py-16 md:py-20">
+ <div class="text-xs uppercase tracking-[0.2em] text-accent">Breadth of support</div>
+ <h2 class="mt-2 font-display text-3xl font-bold text-primary md:text-4xl">What Ruhil Core Supports can help with</h2>
+ <p class="mt-3 max-w-2xl text-foreground/70">Beyond our four specialist streams, Core Supports funding can cover a wide range of everyday activities. Here's how we typically support participants across Greater Western Sydney.</p>
+ <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+ <div class="core-area-card">
+ <div class="core-area-card__icon"><i data-lucide="droplets" class="h-5 w-5"></i></div>
+ <div>
+ <h3 class="font-display text-base font-bold text-primary">Personal hygiene &amp; grooming</h3>
+ <p class="mt-1 text-sm leading-relaxed text-foreground/65">Showering, hair care, shaving, skin care and getting ready for the day — delivered with dignity and never rushed.</p>
+ </div>
+ </div>
+ <div class="core-area-card">
+ <div class="core-area-card__icon"><i data-lucide="shirt" class="h-5 w-5"></i></div>
+ <div>
+ <h3 class="font-display text-base font-bold text-primary">Dressing &amp; mobility</h3>
+ <p class="mt-1 text-sm leading-relaxed text-foreground/65">Help choosing clothing, safe transfers, walking support and use of hoists, slide sheets and mobility aids.</p>
+ </div>
+ </div>
+ <div class="core-area-card">
+ <div class="core-area-card__icon"><i data-lucide="utensils" class="h-5 w-5"></i></div>
+ <div>
+ <h3 class="font-display text-base font-bold text-primary">Meal preparation &amp; nutrition</h3>
+ <p class="mt-1 text-sm leading-relaxed text-foreground/65">Planning, shopping for and preparing nutritious meals — plus supportive feeding assistance where required.</p>
+ </div>
+ </div>
+ <div class="core-area-card">
+ <div class="core-area-card__icon"><i data-lucide="sparkles" class="h-5 w-5"></i></div>
+ <div>
+ <h3 class="font-display text-base font-bold text-primary">Domestic &amp; household tasks</h3>
+ <p class="mt-1 text-sm leading-relaxed text-foreground/65">Cleaning, laundry, tidying and light garden maintenance so your home stays calm, safe and manageable.</p>
+ </div>
+ </div>
+ <div class="core-area-card">
+ <div class="core-area-card__icon"><i data-lucide="map-pin" class="h-5 w-5"></i></div>
+ <div>
+ <h3 class="font-display text-base font-bold text-primary">Community &amp; social outings</h3>
+ <p class="mt-1 text-sm leading-relaxed text-foreground/65">Cafés, parks, clubs, events, classes and faith communities — chosen by you with a worker who knows you.</p>
+ </div>
+ </div>
+ <div class="core-area-card">
+ <div class="core-area-card__icon"><i data-lucide="bus" class="h-5 w-5"></i></div>
+ <div>
+ <h3 class="font-display text-base font-bold text-primary">Transport &amp; travel training</h3>
+ <p class="mt-1 text-sm leading-relaxed text-foreground/65">Door-to-door support to appointments and programs, plus confidence building on public transport.</p>
+ </div>
+ </div>
+ <div class="core-area-card">
+ <div class="core-area-card__icon"><i data-lucide="book-open" class="h-5 w-5"></i></div>
+ <div>
+ <h3 class="font-display text-base font-bold text-primary">Life skills &amp; routines</h3>
+ <p class="mt-1 text-sm leading-relaxed text-foreground/65">Cooking, budgeting, communication, digital skills and daily routines — built step by step in real settings.</p>
+ </div>
+ </div>
+ <div class="core-area-card">
+ <div class="core-area-card__icon"><i data-lucide="heart-pulse" class="h-5 w-5"></i></div>
+ <div>
+ <h3 class="font-display text-base font-bold text-primary">Complex health routines</h3>
+ <p class="mt-1 text-sm leading-relaxed text-foreground/65">PEG feeding, seizure plans, bowel care, tracheostomy, ventilation and diabetes management with clinical oversight.</p>
+ </div>
+ </div>
+ <div class="core-area-card">
+ <div class="core-area-card__icon"><i data-lucide="message-circle" class="h-5 w-5"></i></div>
+ <div>
+ <h3 class="font-display text-base font-bold text-primary">Social &amp; communication skills</h3>
+ <p class="mt-1 text-sm leading-relaxed text-foreground/65">Gentle practice of conversation, reading social cues and building confidence in busy environments.</p>
+ </div>
+ </div>
+ </div>
+ </section>
+
+ <!-- Who it's for + Funding -->
+ <section class="border-y border-border bg-secondary/40 py-16 md:py-20">
+ <div class="container-prose grid gap-12 lg:grid-cols-2">
+ <div>
+ <div class="text-xs uppercase tracking-[0.2em] text-accent">Who it's for</div>
+ <h2 class="mt-2 font-display text-3xl font-bold text-primary">Who benefits from Core Supports?</h2>
+ <p class="mt-4 text-foreground/75">Core Supports are for NDIS participants of all ages who need practical help to live more independently, stay connected and manage everyday health and personal routines.</p>
+ <ul class="mt-6 space-y-3">
+ <li class="flex gap-3 text-sm text-foreground/85"><i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i><span>Participants with Core Supports funding in their NDIS plan</span></li>
+ <li class="flex gap-3 text-sm text-foreground/85"><i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i><span>People living at home, with family or in shared accommodation (SIL)</span></li>
+ <li class="flex gap-3 text-sm text-foreground/85"><i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i><span>Participants with physical, intellectual, sensory or psychosocial disability</span></li>
+ <li class="flex gap-3 text-sm text-foreground/85"><i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i><span>Those needing help with personal care, community access or complex daily routines</span></li>
+ <li class="flex gap-3 text-sm text-foreground/85"><i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i><span>Families and carers seeking reliable, consistent weekly support</span></li>
+ <li class="flex gap-3 text-sm text-foreground/85"><i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i><span>Participants transferring from another provider or starting NDIS for the first time</span></li>
+ </ul>
+ </div>
+ <div>
+ <div class="text-xs uppercase tracking-[0.2em] text-accent">Funding &amp; billing</div>
+ <h2 class="mt-2 font-display text-3xl font-bold text-primary">How Core Supports are funded</h2>
+ <p class="mt-4 text-foreground/75">We work with all three NDIS plan management types and bill at the NDIA price cap — no hidden fees, no mark-ups.</p>
+ <div class="mt-6 space-y-4">
+ <div class="rounded-xl border border-border bg-card p-5">
+ <h3 class="font-display text-base font-bold text-primary">NDIA-managed</h3>
+ <p class="mt-1.5 text-sm text-foreground/65">We claim directly from the NDIA. You choose your supports and we handle the paperwork.</p>
+ </div>
+ <div class="rounded-xl border border-border bg-card p-5">
+ <h3 class="font-display text-base font-bold text-primary">Plan-managed</h3>
+ <p class="mt-1.5 text-sm text-foreground/65">We invoice your plan manager after each service. You stay in control with clear statements.</p>
+ </div>
+ <div class="rounded-xl border border-border bg-card p-5">
+ <h3 class="font-display text-base font-bold text-primary">Self-managed</h3>
+ <p class="mt-1.5 text-sm text-foreground/65">We send invoices to you (or your nominee) for payment from your NDIS funding.</p>
+ </div>
+ </div>
+ <p class="mt-5 text-sm text-foreground/60">See our <a href="price-guide.html" class="font-semibold text-accent hover:underline">NDIS price guide</a> for current support item rates, or ask us for a personalised estimate based on your plan.</p>
+ </div>
+ </div>
+ </section>
+
+ <!-- How it works -->
+ <section class="container-prose py-16 md:py-20">
+ <div class="text-xs uppercase tracking-[0.2em] text-accent">Getting started</div>
+ <h2 class="mt-2 font-display text-3xl font-bold text-primary md:text-4xl">How to start Core Supports with Ruhil Care</h2>
+ <p class="mt-3 max-w-2xl text-foreground/70">No pressure, no jargon — just a clear path from first conversation to supports that feel right.</p>
+ <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+ <div class="services-step-card">
+ <span class="services-step-card__num">01</span>
+ <h3 class="mt-3 font-display text-lg font-bold text-primary">Reach out</h3>
+ <p class="mt-2 text-sm leading-relaxed text-foreground/70">Call, email or register online. Tell us your goals, your week and what's in your NDIS plan.</p>
+ </div>
+ <div class="services-step-card">
+ <span class="services-step-card__num">02</span>
+ <h3 class="mt-3 font-display text-lg font-bold text-primary">Free consult</h3>
+ <p class="mt-2 text-sm leading-relaxed text-foreground/70">We meet in person, by phone or video, review your funding and recommend the right mix of supports.</p>
+ </div>
+ <div class="services-step-card">
+ <span class="services-step-card__num">03</span>
+ <h3 class="mt-3 font-display text-lg font-bold text-primary">Match your team</h3>
+ <p class="mt-2 text-sm leading-relaxed text-foreground/70">We pair you with workers matched on language, culture, personality and the activities you enjoy.</p>
+ </div>
+ <div class="services-step-card">
+ <span class="services-step-card__num">04</span>
+ <h3 class="mt-3 font-display text-lg font-bold text-primary">Start &amp; review</h3>
+ <p class="mt-2 text-sm leading-relaxed text-foreground/70">Supports begin — usually within 7-14 days. We check in regularly and adjust as your life changes.</p>
+ </div>
+ </div>
+ </section>
+
+ <!-- FAQ -->
+ <section class="border-t border-border bg-cream/30 py-16 md:py-20">
+ <div class="container-prose">
+ <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+ <div>
+ <div class="text-xs uppercase tracking-[0.2em] text-accent">FAQ</div>
+ <h2 class="mt-2 font-display text-3xl font-bold text-primary md:text-4xl">Common questions about Core Supports</h2>
+ </div>
+ <a href="tel:1300011500" class="inline-flex w-fit items-center gap-2 rounded-full bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground">
+ <i data-lucide="phone" class="h-4 w-4"></i> 1300 011 500
+ </a>
+ </div>
+ <div class="mt-10 space-y-3">
+ <details class="group rounded-2xl border border-border bg-card p-6 shadow-sm"><summary class="flex cursor-pointer items-start justify-between gap-4 font-display text-lg text-primary"><span>What is the difference between Core Supports and Capacity Building?</span><span class="mt-1 text-accent transition-transform group-open:rotate-45">+</span></summary><p class="mt-3 text-sm leading-relaxed text-foreground/75">Core Supports fund everyday help you need now — personal care, community access, transport and domestic tasks. Capacity Building funds supports that build your skills and independence over time, such as life-skills coaching, therapy and support coordination. Many participants have both budgets in their plan.</p></details>
+ <details class="group rounded-2xl border border-border bg-card p-6 shadow-sm"><summary class="flex cursor-pointer items-start justify-between gap-4 font-display text-lg text-primary"><span>Do I need an approved NDIS plan to access Core Supports?</span><span class="mt-1 text-accent transition-transform group-open:rotate-45">+</span></summary><p class="mt-3 text-sm leading-relaxed text-foreground/75">Yes — to use NDIS-funded Core Supports you'll need an active plan with funding in the relevant Core support category. If you're still waiting on approval or planning your first plan, our team can talk you through what to ask for at your planning meeting.</p></details>
+ <details class="group rounded-2xl border border-border bg-card p-6 shadow-sm"><summary class="flex cursor-pointer items-start justify-between gap-4 font-display text-lg text-primary"><span>Can I combine multiple Core support types?</span><span class="mt-1 text-accent transition-transform group-open:rotate-45">+</span></summary><p class="mt-3 text-sm leading-relaxed text-foreground/75">Absolutely. Most participants use a mix — for example personal care on weekday mornings, community participation on weekends and life-skills sessions to build independence. We help you map your plan against a sample week so funding is used effectively.</p></details>
+ <details class="group rounded-2xl border border-border bg-card p-6 shadow-sm"><summary class="flex cursor-pointer items-start justify-between gap-4 font-display text-lg text-primary"><span>Can I choose my own support worker?</span><span class="mt-1 text-accent transition-transform group-open:rotate-45">+</span></summary><p class="mt-3 text-sm leading-relaxed text-foreground/75">Yes. We match workers based on your interests, language, gender preference, cultural background and routine. You can meet your worker before supports begin and request a change at any time — no awkward conversations needed.</p></details>
+ <details class="group rounded-2xl border border-border bg-card p-6 shadow-sm"><summary class="flex cursor-pointer items-start justify-between gap-4 font-display text-lg text-primary"><span>How quickly can Core Supports start?</span><span class="mt-1 text-accent transition-transform group-open:rotate-45">+</span></summary><p class="mt-3 text-sm leading-relaxed text-foreground/75">Personal care, community participation and life skills can often begin within 7-14 days of your first conversation. High-intensity supports may need a short clinical assessment and care-plan setup before the first shift — we'll be upfront about timelines.</p></details>
+ <details class="group rounded-2xl border border-border bg-card p-6 shadow-sm"><summary class="flex cursor-pointer items-start justify-between gap-4 font-display text-lg text-primary"><span>How much do Core Supports cost?</span><span class="mt-1 text-accent transition-transform group-open:rotate-45">+</span></summary><p class="mt-3 text-sm leading-relaxed text-foreground/75">Every service is charged at the NDIS price limit for the relevant support item — no hidden fees. See our <a href="price-guide.html" class="font-semibold text-accent hover:underline">price guide</a> for common rates, or ask for a personalised estimate based on your plan and weekly schedule.</p></details>
+ </div>
+ </div>
+ </section>
+
+ <!-- CTA -->
+ <section class="bg-primary">
+ <div class="container-prose py-16 text-primary-foreground">
+ <div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+ <div>
+ <h2 class="font-display text-3xl font-bold text-white md:text-4xl">Ready to talk about Core Supports?</h2>
+ <p class="mt-2 max-w-xl text-primary-foreground/85">Share your goals and NDIS plan details — we'll suggest the right mix of supports and help you get started, free of charge.</p>
+ </div>
+ <div class="flex flex-wrap gap-3">
+ <a href="register-interest.html" class="inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-semibold text-accent-foreground hover:bg-accent/90">
+ Register your interest <i data-lucide="arrow-right" class="h-4 w-4"></i>
+ </a>
+ <a href="services.html" class="inline-flex items-center gap-2 rounded-full border border-primary-foreground/30 bg-primary-foreground/10 px-6 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary-foreground/20">
+ View all services
+ </a>
+ </div>
+ </div>
+ </div>
+ </section>
+
+ </main>
+
+ <footer id="site-footer" class="site-footer"></footer>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+ <script src="../assets/js/site-header.js"></script>
+ <script src="../assets/js/site-footer.js"></script>
+ <script src="../assets/js/site-leads.js"></script> <script src="../assets/js/site-seo-data.js"></script>
+ <script src="../assets/js/site-seo.js"></script>
+ <script src="../assets/js/site-widgets.js"></script>
+
+ <script src="../assets/js/main.js"></script>
+</body>
+</html>

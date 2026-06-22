@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link rel="icon" href="../assets/favicon.png" type="image/png">
+ <link rel="apple-touch-icon" href="../assets/favicon.png">
+
+ <title>Registered NDIS Provider | Ruhil Care</title>
+ <meta name="description" content="Ruhil Care is a Registered NDIS Provider helping participants understand their plan, access supports and live independently across NSW.">
+ <link rel="canonical" href="ndis.html">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="../assets/css/custom.css">
+ <script src="https://cdn.tailwindcss.com"></script>
+ <script>
+ tailwind.config = {
+ theme: {
+ extend: {
+ colors: {
+ background: 'oklch(1 0 0)', foreground: 'oklch(0.18 0.06 255)',
+ primary: 'oklch(0.22 0.14 255)', 'primary-foreground': 'oklch(1 0 0)',
+ secondary: 'oklch(0.93 0.03 255)', muted: 'oklch(0.94 0.02 255)',
+ 'muted-foreground': 'oklch(0.50 0.04 255)', accent: 'oklch(0.66 0.22 40)',
+ 'accent-foreground': 'oklch(1 0 0)', border: 'oklch(0.88 0.02 255)',
+ cream: 'oklch(0.96 0.015 250)', sage: 'oklch(0.60 0.08 255)',
+ card: 'oklch(1 0 0)',
+ },
+ fontFamily: { display: ['Manrope', 'system-ui', 'sans-serif'], sans: ['Manrope', 'system-ui', 'sans-serif'] },
+ },
+ },
+ };
+ </script>
+</head>
+<body class="flex min-h-screen flex-col">
+
+ <header id="site-header"></header>
+
+ <main class="flex-1 page-transition-in">
+
+ <!-- Hero -->
+ <section class="relative w-full overflow-hidden bg-black md:aspect-[16/7]">
+ <img src="../assets/images/cecil-park-hq-banner.png" alt="Ruhil Care Cecil Park Social Hub — registered NDIS provider sign at 225-231 Wallgrove Road" width="1920" height="840" class="absolute inset-0 h-full w-full object-cover object-[center_42%] sm:object-center">
+ <div class="absolute inset-0 bg-black/55"></div>
+ <div class="container-prose relative py-12 sm:py-16 md:absolute md:inset-0 md:flex md:flex-col md:justify-center md:py-0">
+ <div class="max-w-2xl">
+ <div class="inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-1.5 text-xs uppercase tracking-[0.2em] text-white">
+ <i data-lucide="shield-check" class="h-3.5 w-3.5"></i> Registered NDIS Provider
+ </div>
+ <h1 class="mt-4 font-display text-3xl leading-[1.1] text-white sm:text-4xl md:text-5xl lg:text-6xl">With you, for you, forever.</h1>
+ <p class="mt-5 max-w-xl text-lg text-white/90">
+ The National Disability Insurance Scheme is funding for Australians under 65 with
+ permanent and significant disability. As a registered provider, Ruhil Care helps
+ you understand your plan, choose your supports, and turn funding into real outcomes
+ that improve quality of life.
+ </p>
+ <div class="mt-8 flex flex-wrap gap-3">
+ <a href="register-interest.html" class="inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-semibold text-accent-foreground hover:bg-accent/90">
+ Register interest <i data-lucide="arrow-right" class="h-4 w-4"></i>
+ </a>
+ <a href="services.html" class="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-6 py-3 text-sm font-semibold text-white hover:bg-white/20">
+ <i data-lucide="layers" class="h-4 w-4"></i> Our services
+ </a>
+ <a href="tel:1300011500" class="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-6 py-3 text-sm font-semibold text-white hover:bg-white/20">
+ <i data-lucide="phone" class="h-4 w-4"></i> 1300 011 500
+ </a>
+ </div>
+ </div>
+ </div>
+ </section>
+<!-- Benefits -->
+ <section class="container-prose py-20">
+ <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+ <div class="rounded-2xl border border-border bg-card p-6 shadow-sm transition-transform hover:-translate-y-1">
+ <div class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-accent/15 text-accent"><i data-lucide="wallet" class="h-6 w-6"></i></div>
+ <h3 class="mt-4 font-display text-lg text-primary">Funds disability care services</h3>
+ <p class="mt-2 text-sm text-foreground/70">Reasonable and necessary supports paid through your individual NDIS plan.</p>
+ </div>
+ <div class="rounded-2xl border border-border bg-card p-6 shadow-sm transition-transform hover:-translate-y-1">
+ <div class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-accent/15 text-accent"><i data-lucide="clock" class="h-6 w-6"></i></div>
+ <h3 class="mt-4 font-display text-lg text-primary">Provides access to amenities 24/7</h3>
+ <p class="mt-2 text-sm text-foreground/70">Round-the-clock support coordination for participants who need it.</p>
+ </div>
+ <div class="rounded-2xl border border-border bg-card p-6 shadow-sm transition-transform hover:-translate-y-1">
+ <div class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-accent/15 text-accent"><i data-lucide="trending-up" class="h-6 w-6"></i></div>
+ <h3 class="mt-4 font-display text-lg text-primary">Boosts the pace of your recovery</h3>
+ <p class="mt-2 text-sm text-foreground/70">Therapies, training and capacity building tailored to your goals.</p>
+ </div>
+ <div class="rounded-2xl border border-border bg-card p-6 shadow-sm transition-transform hover:-translate-y-1">
+ <div class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-accent/15 text-accent"><i data-lucide="wrench" class="h-6 w-6"></i></div>
+ <h3 class="mt-4 font-display text-lg text-primary">Obtain necessary equipment</h3>
+ <p class="mt-2 text-sm text-foreground/70">Assistive technology, home modifications and consumables when eligible.</p>
+ </div>
+ </div>
+ </section>
+
+ <!-- Does NDIS fund our services -->
+ <section class="border-y border-border bg-cream/50">
+ <div class="container-prose grid gap-12 py-16 md:grid-cols-5 md:items-center">
+ <div class="relative overflow-hidden rounded-3xl shadow-card md:col-span-2">
+ <img src="../assets/images/community.jpg" alt="Community participation" width="1024" height="768" loading="lazy" class="aspect-[4/3] w-full object-cover">
+ <div class="absolute inset-0 bg-black/30"></div>
+ </div>
+ <div class="md:col-span-3">
+ <div class="text-xs uppercase tracking-[0.2em] text-accent">Funding</div>
+ <h2 class="mt-2 font-display text-4xl text-primary">Does the NDIS fund Ruhil Care's services?</h2>
+ <p class="mt-4 text-foreground/75">
+ Yes - all our services are mapped to NDIS support categories and delivered in line
+ with the latest <a href="price-guide.html" class="font-semibold text-accent hover:underline">NDIS price guide</a>. If you have funding for <a href="core-supports.html" class="font-semibold text-accent hover:underline">Core Supports</a>, Capacity
+ Building or Capital Supports, our team will help you understand exactly what you can
+ claim and how to make every dollar count.
+ </p>
+ <p class="mt-3 text-foreground/75">
+ Not sure if your plan covers what you need? We'll review it with you - at no cost,
+ with no obligation - and recommend the right next step.
+ </p>
+ </div>
+ </div>
+ </section>
+
+ <!-- What NDIS funds -->
+ <section class="container-prose py-20">
+ <div class="grid gap-12 md:grid-cols-2">
+ <div>
+ <div class="text-xs uppercase tracking-[0.2em] text-accent">Coverage</div>
+ <h2 class="mt-2 font-display text-4xl text-primary">What services and equipment does the NDIS fund?</h2>
+ <p class="mt-4 text-foreground/75">
+ Your plan can include a broad range of supports designed to build independence,
+ skills and community connection. Common funded supports include:
+ </p>
+ <ul class="mt-6 grid gap-3 sm:grid-cols-2">
+ <li class="flex gap-3 rounded-xl border border-border bg-card p-3 text-sm text-foreground/85"><i data-lucide="check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-accent"></i> Assistance with daily living activities</li>
+ <li class="flex gap-3 rounded-xl border border-border bg-card p-3 text-sm text-foreground/85"><i data-lucide="check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-accent"></i> Personal care programs</li>
+ <li class="flex gap-3 rounded-xl border border-border bg-card p-3 text-sm text-foreground/85"><i data-lucide="check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-accent"></i> Community participation and social support</li>
+ <li class="flex gap-3 rounded-xl border border-border bg-card p-3 text-sm text-foreground/85"><i data-lucide="check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-accent"></i> Therapy and training (OT, physio, speech)</li>
+ <li class="flex gap-3 rounded-xl border border-border bg-card p-3 text-sm text-foreground/85"><i data-lucide="check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-accent"></i> Assistive technology</li>
+ <li class="flex gap-3 rounded-xl border border-border bg-card p-3 text-sm text-foreground/85"><i data-lucide="check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-accent"></i> Home &amp; vehicle modifications</li>
+ <li class="flex gap-3 rounded-xl border border-border bg-card p-3 text-sm text-foreground/85"><i data-lucide="check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-accent"></i> Support coordination and plan management</li>
+ <li class="flex gap-3 rounded-xl border border-border bg-card p-3 text-sm text-foreground/85"><i data-lucide="check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-accent"></i> Short-term accommodation &amp; respite</li>
+ </ul>
+ </div>
+ <div class="relative overflow-hidden rounded-3xl shadow-card">
+ <img src="../assets/images/personal-care.jpg" alt="Personal care support" width="1024" height="1024" loading="lazy" class="h-full w-full object-cover">
+ <div class="absolute inset-0 bg-black/30"></div>
+ </div>
+ </div>
+ </section>
+
+ <!-- What does a provider do -->
+ <section class="border-y border-border bg-cream/50">
+ <div class="container-prose py-20">
+ <div class="text-xs uppercase tracking-[0.2em] text-accent">Our role</div>
+ <h2 class="mt-2 font-display text-4xl text-primary">What does an NDIS provider do?</h2>
+ <p class="mt-4 max-w-2xl text-foreground/75">
+ A provider delivers the supports funded in your plan and walks alongside you from the
+ first conversation to long-term partnership.
+ </p>
+ <div class="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+ <div class="relative rounded-2xl border border-border bg-card p-6 shadow-card">
+ <div class="absolute -top-3 left-6 rounded-full bg-accent px-3 py-1 text-xs font-semibold text-accent-foreground">01</div>
+ <i data-lucide="compass" class="mt-2 h-6 w-6 text-accent"></i>
+ <h3 class="mt-4 font-display text-lg text-primary">Understand your plan</h3>
+ <p class="mt-2 text-sm text-foreground/70">We sit down with you to map out goals, supports and budgets in plain language.</p>
+ </div>
+ <div class="relative rounded-2xl border border-border bg-card p-6 shadow-card">
+ <div class="absolute -top-3 left-6 rounded-full bg-accent px-3 py-1 text-xs font-semibold text-accent-foreground">02</div>
+ <i data-lucide="heart-handshake" class="mt-2 h-6 w-6 text-accent"></i>
+ <h3 class="mt-4 font-display text-lg text-primary">Match the right team</h3>
+ <p class="mt-2 text-sm text-foreground/70">We pair you with workers who fit your culture, language and personality.</p>
+ </div>
+ <div class="relative rounded-2xl border border-border bg-card p-6 shadow-card">
+ <div class="absolute -top-3 left-6 rounded-full bg-accent px-3 py-1 text-xs font-semibold text-accent-foreground">03</div>
+ <i data-lucide="sparkles" class="mt-2 h-6 w-6 text-accent"></i>
+ <h3 class="mt-4 font-display text-lg text-primary">Deliver, with care</h3>
+ <p class="mt-2 text-sm text-foreground/70">We provide services that respect your choice and control at every step.</p>
+ </div>
+ <div class="relative rounded-2xl border border-border bg-card p-6 shadow-card">
+ <div class="absolute -top-3 left-6 rounded-full bg-accent px-3 py-1 text-xs font-semibold text-accent-foreground">04</div>
+ <i data-lucide="shield-check" class="mt-2 h-6 w-6 text-accent"></i>
+ <h3 class="mt-4 font-display text-lg text-primary">Review and adapt</h3>
+ <p class="mt-2 text-sm text-foreground/70">Life changes - your supports should too. We re-plan with you regularly.</p>
+ </div>
+ </div>
+ </div>
+ </section>
+
+ <!-- How to apply -->
+ <section class="container-prose py-20">
+ <div class="text-xs uppercase tracking-[0.2em] text-accent">Getting started</div>
+ <h2 class="mt-2 font-display text-4xl text-primary">How to apply for NDIS support</h2>
+ <p class="mt-4 max-w-2xl text-foreground/75">
+ Applying for the NDIS is straightforward once you know the steps. Our team can help you
+ prepare your application and gather the right evidence.
+ </p>
+ <ol class="mt-10 grid gap-5 md:grid-cols-2">
+ <li class="flex gap-4 rounded-2xl border border-border bg-card p-6 shadow-sm">
+ <div class="font-display text-4xl text-accent/40">01</div>
+ <p class="text-sm leading-relaxed text-foreground/80">Check eligibility - visit the NDIS website or call 1800 800 110 to confirm you meet the requirements.</p>
+ </li>
+ <li class="flex gap-4 rounded-2xl border border-border bg-card p-6 shadow-sm">
+ <div class="font-display text-4xl text-accent/40">02</div>
+ <p class="text-sm leading-relaxed text-foreground/80">Request an Access Request Form from your Local Area Coordinator or download it from ndis.gov.au.</p>
+ </li>
+ <li class="flex gap-4 rounded-2xl border border-border bg-card p-6 shadow-sm">
+ <div class="font-display text-4xl text-accent/40">03</div>
+ <p class="text-sm leading-relaxed text-foreground/80">Gather supporting evidence - medical reports, letters from healthcare professionals and proof of disability.</p>
+ </li>
+ <li class="flex gap-4 rounded-2xl border border-border bg-card p-6 shadow-sm">
+ <div class="font-display text-4xl text-accent/40">04</div>
+ <p class="text-sm leading-relaxed text-foreground/80">Submit your application online, by email, by post, or in person at an NDIS office.</p>
+ </li>
+ <li class="flex gap-4 rounded-2xl border border-border bg-card p-6 shadow-sm">
+ <div class="font-display text-4xl text-accent/40">05</div>
+ <p class="text-sm leading-relaxed text-foreground/80">Wait for the access decision - the NDIA reviews your application and confirms eligibility.</p>
+ </li>
+ <li class="flex gap-4 rounded-2xl border border-border bg-card p-6 shadow-sm">
+ <div class="font-display text-4xl text-accent/40">06</div>
+ <p class="text-sm leading-relaxed text-foreground/80">Plan with your NDIS planner - develop a tailored plan that meets your goals, then choose providers like Ruhil Care.</p>
+ </li>
+ </ol>
+ </section>
+
+ <!-- Choose Ruhil Care -->
+ <section class="bg-gradient-sage">
+ <div class="container-prose grid gap-12 py-20 md:grid-cols-2 md:items-center">
+ <div class="relative overflow-hidden rounded-3xl shadow-card">
+ <img src="../assets/images/who-we-are.jpg" alt="The Ruhil Care team" width="1024" height="768" loading="lazy" class="aspect-[4/3] w-full object-cover">
+ <div class="absolute inset-0 bg-black/30"></div>
+ </div>
+ <div class="text-primary-foreground">
+ <div class="text-xs uppercase tracking-[0.2em] text-primary-foreground/80">Why Ruhil Care</div>
+ <h2 class="mt-2 font-display text-4xl text-accent">Choose Ruhil Care for</h2>
+ <ul class="mt-6 space-y-3">
+ <li class="flex items-start gap-3 text-primary-foreground/95"><i data-lucide="check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-accent"></i><span>Thoughtful, experienced staff</span></li>
+ <li class="flex items-start gap-3 text-primary-foreground/95"><i data-lucide="check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-accent"></i><span>Culturally and linguistically diverse team</span></li>
+ <li class="flex items-start gap-3 text-primary-foreground/95"><i data-lucide="check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-accent"></i><span>Servicing across metropolitan and regional NSW</span></li>
+ <li class="flex items-start gap-3 text-primary-foreground/95"><i data-lucide="check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-accent"></i><span>Engaging in upskilling and capacity building</span></li>
+ <li class="flex items-start gap-3 text-primary-foreground/95"><i data-lucide="check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-accent"></i><span>Holistic assessments and ongoing reviews</span></li>
+ </ul>
+ <a href="register-interest.html" class="mt-8 inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-semibold text-accent-foreground hover:bg-accent/90">
+ Register interest <i data-lucide="arrow-right" class="h-4 w-4"></i>
+ </a>
+ </div>
+ </div>
+ </section>
+
+ <!-- FAQ -->
+ <section class="border-y border-border bg-cream/50">
+ <div class="container-prose py-20">
+ <div class="text-xs uppercase tracking-[0.2em] text-accent">FAQ</div>
+ <h2 class="mt-2 font-display text-4xl text-primary">Frequently asked questions</h2>
+ <div class="mt-10 space-y-4">
+ <details class="group rounded-2xl border border-border bg-card p-6 shadow-sm">
+ <summary class="flex cursor-pointer items-start justify-between gap-4 font-display text-lg text-primary">
+ <span>What types of support does NDIS funding cover?</span>
+ <span class="mt-1 text-2xl leading-none text-accent transition-transform group-open:rotate-45">+</span>
+ </summary>
+ <p class="mt-3 text-sm leading-relaxed text-foreground/75">Funding covers reasonable and necessary supports related to your disability - including daily living, social and community participation, transport, therapy, assistive technology, home modifications, supported independent living and support coordination.</p>
+ </details>
+ <details class="group rounded-2xl border border-border bg-card p-6 shadow-sm">
+ <summary class="flex cursor-pointer items-start justify-between gap-4 font-display text-lg text-primary">
+ <span>Does the NDIS cover the cost of medical care like diagnostic tests, treatment, medication or hospital visits?</span>
+ <span class="mt-1 text-2xl leading-none text-accent transition-transform group-open:rotate-45">+</span>
+ </summary>
+ <p class="mt-3 text-sm leading-relaxed text-foreground/75">No. Day-to-day medical care, prescriptions and hospital services remain the responsibility of Medicare and the public health system. The NDIS funds disability-specific supports that are not covered by other government services.</p>
+ </details>
+ <details class="group rounded-2xl border border-border bg-card p-6 shadow-sm">
+ <summary class="flex cursor-pointer items-start justify-between gap-4 font-display text-lg text-primary">
+ <span>Are the Disability Support Pension and the NDIS linked?</span>
+ <span class="mt-1 text-2xl leading-none text-accent transition-transform group-open:rotate-45">+</span>
+ </summary>
+ <p class="mt-3 text-sm leading-relaxed text-foreground/75">They're separate. The Disability Support Pension is an income payment from Centrelink, while the NDIS funds supports and services. You can receive both at the same time if you meet each scheme's eligibility criteria.</p>
+ </details>
+ <details class="group rounded-2xl border border-border bg-card p-6 shadow-sm">
+ <summary class="flex cursor-pointer items-start justify-between gap-4 font-display text-lg text-primary">
+ <span>Where can I go for more information on NDIS?</span>
+ <span class="mt-1 text-2xl leading-none text-accent transition-transform group-open:rotate-45">+</span>
+ </summary>
+ <p class="mt-3 text-sm leading-relaxed text-foreground/75">Visit ndis.gov.au, call 1800 800 110, or contact your Local Area Coordinator. Our team at Ruhil Care is also happy to walk you through it - call us on 1300 011 500.</p>
+ </details>
+ <details class="group rounded-2xl border border-border bg-card p-6 shadow-sm">
+ <summary class="flex cursor-pointer items-start justify-between gap-4 font-display text-lg text-primary">
+ <span>Can a participant younger than seven receive funding under the NDIS?</span>
+ <span class="mt-1 text-2xl leading-none text-accent transition-transform group-open:rotate-45">+</span>
+ </summary>
+ <p class="mt-3 text-sm leading-relaxed text-foreground/75">Yes. Children under seven access support through the Early Childhood Approach, which connects families with an Early Childhood Partner who provides short-term early intervention and helps determine if NDIS funding is needed.</p>
+ </details>
+ <details class="group rounded-2xl border border-border bg-card p-6 shadow-sm">
+ <summary class="flex cursor-pointer items-start justify-between gap-4 font-display text-lg text-primary">
+ <span>Can services start immediately?</span>
+ <span class="mt-1 text-2xl leading-none text-accent transition-transform group-open:rotate-45">+</span>
+ </summary>
+ <p class="mt-3 text-sm leading-relaxed text-foreground/75">Yes - service can start immediately. Once we understand your plan and goals, we match support workers and begin delivering supports right away. Most participants start within the same week.</p>
+ </details>
+ </div>
+ </div>
+ </section>
+
+ <!-- Questions banner -->
+ <section class="bg-gradient-warm">
+ <div class="container-prose flex flex-col items-start gap-6 py-12 md:flex-row md:items-center md:justify-between">
+ <div>
+ <h3 class="font-display text-2xl text-primary md:text-3xl">Any questions about our services or your specific needs?</h3>
+ <p class="mt-2 text-foreground/75">Reach out and our team will get back to you within one business day.</p>
+ </div>
+ <a href="register-interest.html" class="inline-flex shrink-0 items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-semibold text-accent-foreground hover:bg-accent/90">
+ Register for interest <i data-lucide="arrow-right" class="h-4 w-4"></i>
+ </a>
+ </div>
+ </section>
+
+ <!-- Why choose us -->
+ <section class="container-prose py-20">
+ <div class="text-center">
+ <div class="text-xs uppercase tracking-[0.2em] text-accent">Why choose us</div>
+ <h2 class="mt-2 font-display text-4xl text-primary">Care that puts you at the centre</h2>
+ </div>
+ <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+ <div class="flex items-start gap-4 rounded-2xl border border-border bg-card p-6 shadow-sm">
+ <div class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-accent/15 text-accent"><i data-lucide="award" class="h-5 w-5"></i></div>
+ <div class="font-display text-base text-primary">Highly qualified, experienced professionals</div>
+ </div>
+ <div class="flex items-start gap-4 rounded-2xl border border-border bg-card p-6 shadow-sm">
+ <div class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-accent/15 text-accent"><i data-lucide="hand-heart" class="h-5 w-5"></i></div>
+ <div class="font-display text-base text-primary">Personalised, person-centred support</div>
+ </div>
+ <div class="flex items-start gap-4 rounded-2xl border border-border bg-card p-6 shadow-sm">
+ <div class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-accent/15 text-accent"><i data-lucide="smile" class="h-5 w-5"></i></div>
+ <div class="font-display text-base text-primary">Friendly and warm personal caregivers</div>
+ </div>
+ <div class="flex items-start gap-4 rounded-2xl border border-border bg-card p-6 shadow-sm">
+ <div class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-accent/15 text-accent"><i data-lucide="users" class="h-5 w-5"></i></div>
+ <div class="font-display text-base text-primary">Accessible &amp; supportive at every step</div>
+ </div>
+ <div class="flex items-start gap-4 rounded-2xl border border-border bg-card p-6 shadow-sm">
+ <div class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-accent/15 text-accent"><i data-lucide="shield-check" class="h-5 w-5"></i></div>
+ <div class="font-display text-base text-primary">Registered NDIS provider</div>
+ </div>
+ <div class="flex items-start gap-4 rounded-2xl border border-border bg-card p-6 shadow-sm">
+ <div class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-accent/15 text-accent"><i data-lucide="building-2" class="h-5 w-5"></i></div>
+ <div class="font-display text-base text-primary">Evidence-based strategies and techniques</div>
+ </div>
+ </div>
+ </section>
+
+ <!-- About -->
+ <section class="border-t border-border bg-primary text-primary-foreground">
+ <div class="container-prose about-headline__grid">
+ <div class="about-headline__copy">
+ <div class="text-xs uppercase tracking-[0.2em] text-primary-foreground/70">About Ruhil Care</div>
+ <h2 class="mt-2 font-display font-bold text-white">With you, <span class="text-accent">for you,</span> forever.</h2>
+ <p class="mt-4 text-base leading-relaxed text-primary-foreground/85 md:text-lg">
+ Ruhil Care was started with the vision to ensure equal access and opportunity for
+ people with complex needs, so they have choice and control over how they live. Our
+ team is built around lived experience, professional expertise and a genuine
+ commitment to do better - every shift, every visit, every plan review.
+ </p>
+ <p class="mt-3 text-base leading-relaxed text-primary-foreground/85 md:text-lg">
+ Whether you're navigating your first NDIS plan or looking for a provider who truly
+ listens, we'd love to support you on the journey ahead.
+ </p>
+ </div>
+ <aside class="about-contact-card about-contact-card--plain">
+ <div class="about-contact-card__body">
+ <div class="text-sm uppercase tracking-wider text-primary-foreground/70">Talk to our team</div>
+ <a href="tel:1300011500" class="about-contact-card__phone mt-2 block font-display text-primary-foreground">1300 011 500</a>
+ <a href="mailto:info@ruhilcare.com.au" class="mt-2 block text-sm text-primary-foreground/85 hover:underline md:text-base">info@ruhilcare.com.au</a>
+ <div class="mt-3 text-sm text-primary-foreground/70">225-231 Wallgrove Road, Cecil Park, NSW 2178</div>
+ <a href="register-interest.html" class="about-contact-card__cta mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-semibold text-accent-foreground">
+ Register interest <i data-lucide="arrow-right" class="h-4 w-4"></i>
+ </a>
+ </div>
+ </aside>
+ </div>
+ </section>
+
+ </main>
+
+ <footer id="site-footer" class="site-footer"></footer>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+ <script src="../assets/js/site-header.js"></script>
+ <script src="../assets/js/site-footer.js"></script>
+ <script src="../assets/js/site-leads.js"></script> <script src="../assets/js/site-seo-data.js"></script>
+ <script src="../assets/js/site-seo.js"></script>
+ <script src="../assets/js/site-widgets.js"></script>
+
+ <script src="../assets/js/main.js"></script>
+</body>
+</html>

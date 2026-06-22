@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link rel="icon" href="../assets/favicon.png" type="image/png">
+ <link rel="apple-touch-icon" href="../assets/favicon.png">
+
+ <title>Feedback — Ruhil Care</title>
+ <meta name="description" content="Share a compliment or feedback with Ruhil Care. We use your input to keep improving our services.">
+ <link rel="canonical" href="feedback.html">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="../assets/css/custom.css">
+ <script src="https://cdn.tailwindcss.com"></script>
+ <script>
+ tailwind.config = {
+ theme: {
+ extend: {
+ colors: {
+ background: 'oklch(1 0 0)', foreground: 'oklch(0.18 0.06 255)',
+ primary: 'oklch(0.22 0.14 255)', 'primary-foreground': 'oklch(1 0 0)',
+ secondary: 'oklch(0.93 0.03 255)', muted: 'oklch(0.94 0.02 255)',
+ 'muted-foreground': 'oklch(0.50 0.04 255)', accent: 'oklch(0.66 0.22 40)',
+ 'accent-foreground': 'oklch(1 0 0)', border: 'oklch(0.88 0.02 255)',
+ cream: 'oklch(0.96 0.015 250)', card: 'oklch(1 0 0)',
+ },
+ fontFamily: { display: ['Manrope', 'system-ui', 'sans-serif'], sans: ['Manrope', 'system-ui', 'sans-serif'] },
+ },
+ },
+ };
+ </script>
+</head>
+<body class="feedback-page flex min-h-screen flex-col">
+
+ <header id="site-header"></header>
+
+ <main class="flex-1 page-transition-in">
+
+ <!-- Hero -->
+ <section class="feedback-hero relative min-h-[420px] overflow-hidden md:min-h-[480px]">
+ <img src="../assets/images/cecil-park-hq-banner.png" alt="Ruhil Care Cecil Park Social Hub signage" width="1920" height="840" data-feedback-slide class="feedback-hero__slide absolute inset-0 h-full w-full object-cover object-[center_42%] opacity-100 transition-opacity duration-1000">
+ <img src="../assets/images/ruhil-hub-wide.jpg" alt="Ruhil Care Cecil Park Social Hub grounds" width="1920" height="840" data-feedback-slide class="feedback-hero__slide absolute inset-0 h-full w-full object-cover object-center opacity-0 transition-opacity duration-1000">
+ <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/55 to-black/25"></div>
+ <div class="feedback-hero__content container-prose relative flex min-h-[420px] flex-col justify-center py-16 md:min-h-[480px] md:py-20">
+ <div class="max-w-2xl">
+ <div class="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-white backdrop-blur">
+ <i data-lucide="message-square-heart" class="h-3.5 w-3.5 text-accent"></i> Your voice matters
+ </div>
+ <h1 class="mt-5 font-display text-3xl font-bold leading-[1.08] text-white sm:text-4xl md:text-5xl lg:text-6xl">We value your <span class="text-accent">feedback.</span></h1>
+ <p class="mt-5 max-w-xl text-base leading-relaxed text-white/90 md:text-lg">Compliments, suggestions and concerns all help us deliver better NDIS support. Every message is read, acknowledged and used to improve how we care.</p>
+ <div class="mt-8 flex flex-wrap gap-3">
+ <a href="#feedback-section" class="inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-semibold text-accent-foreground shadow-card transition-transform hover:-translate-y-0.5">
+ Share feedback <i data-lucide="arrow-down" class="h-4 w-4"></i>
+ </a>
+ <a href="tel:1300011500" class="inline-flex items-center gap-2 rounded-full border border-white/35 bg-white/10 px-6 py-3 text-sm font-semibold text-white backdrop-blur transition hover:bg-white/20">
+ <i data-lucide="phone" class="h-4 w-4"></i> 1300 011 500
+ </a>
+ </div>
+ </div>
+ </div>
+ </section>
+
+ <!-- Trust strip -->
+ <div class="feedback-trust-strip">
+ <div class="container-prose grid gap-6 py-8 sm:grid-cols-3 sm:gap-4">
+ <div class="feedback-trust-stat">
+ <div class="feedback-trust-stat__icon"><i data-lucide="shield-check" class="h-5 w-5"></i></div>
+ <div class="feedback-trust-stat__label">Confidential &amp; respectful</div>
+ <p class="feedback-trust-stat__desc">Handled with care by our leadership team</p>
+ </div>
+ <div class="feedback-trust-stat">
+ <div class="feedback-trust-stat__icon"><i data-lucide="clock" class="h-5 w-5"></i></div>
+ <div class="feedback-trust-stat__label">Acknowledged quickly</div>
+ <p class="feedback-trust-stat__desc">We respond to every submission</p>
+ </div>
+ <div class="feedback-trust-stat">
+ <div class="feedback-trust-stat__icon"><i data-lucide="trending-up" class="h-5 w-5"></i></div>
+ <div class="feedback-trust-stat__label">Drives real change</div>
+ <p class="feedback-trust-stat__desc">Feedback shapes how we improve services</p>
+ </div>
+ </div>
+ </div>
+
+ <!-- Form -->
+ <section id="feedback-section" class="scroll-mt-28 border-y border-border bg-gradient-warm">
+ <div class="container-prose py-16 md:py-20">
+ <div class="mx-auto max-w-3xl text-center">
+ <div class="text-xs uppercase tracking-[0.2em] text-accent">Share your experience</div>
+ <h2 class="mt-2 font-display text-3xl font-bold text-primary md:text-4xl">Tell us how we're doing</h2>
+ <p class="mt-3 text-foreground/75">Choose a category below and share as much detail as you're comfortable with. Required fields are marked with *.</p>
+ </div>
+ <div class="mt-12 grid gap-10 lg:grid-cols-[1.65fr_1fr] lg:items-start">
+ <form id="feedback-form" class="feedback-form-card rounded-3xl border border-border bg-card p-8 shadow-card md:p-10" novalidate>
+ <div id="feedback-success" class="hidden flex flex-col items-center py-12 text-center">
+ <div class="grid h-16 w-16 place-items-center rounded-full bg-accent/15 text-accent">
+ <i data-lucide="check-circle-2" class="h-8 w-8"></i>
+ </div>
+ <h2 class="mt-5 font-display text-2xl font-bold text-primary">Thank you for your feedback</h2>
+ <p class="mt-2 max-w-sm text-muted-foreground">Your message has been sent to our team. We'll acknowledge it and follow up where needed.</p>
+ </div>
+ <div id="feedback-fields" class="space-y-6">
+ <div>
+ <span class="text-sm font-semibold text-primary">What is your feedback about? *</span>
+ <div class="feedback-type-grid mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3">
+ <button type="button" data-feedback-type="Compliment" class="feedback-type-chip"><i data-lucide="heart" class="h-4 w-4"></i><span>Compliment</span></button>
+ <button type="button" data-feedback-type="Suggestion" class="feedback-type-chip"><i data-lucide="lightbulb" class="h-4 w-4"></i><span>Suggestion</span></button>
+ <button type="button" data-feedback-type="Service" class="feedback-type-chip"><i data-lucide="layers" class="h-4 w-4"></i><span>Service</span></button>
+ <button type="button" data-feedback-type="Staff" class="feedback-type-chip"><i data-lucide="users" class="h-4 w-4"></i><span>Staff</span></button>
+ <button type="button" data-feedback-type="Complaint" class="feedback-type-chip"><i data-lucide="alert-circle" class="h-4 w-4"></i><span>Complaint</span></button>
+ <button type="button" data-feedback-type="Other" class="feedback-type-chip"><i data-lucide="message-circle" class="h-4 w-4"></i><span>Other</span></button>
+ </div>
+ <label class="sr-only" for="feedback-nature">Nature of feedback</label>
+ <select id="feedback-nature" class="field mt-3" name="nature" aria-label="Nature of feedback">
+ <option value="">Or select from the list…</option>
+ <option value="Compliment">Compliment</option>
+ <option value="Suggestion">Suggestion</option>
+ <option value="Service">Service</option>
+ <option value="Staff">Staff</option>
+ <option value="Complaint">Complaint</option>
+ <option value="Other">Other</option>
+ </select>
+ <span data-error="nature" class="mt-1 hidden block text-xs" style="color: var(--destructive)"></span>
+ </div>
+ <div class="grid gap-5 sm:grid-cols-2">
+ <label class="block">
+ <span class="text-sm font-medium">Name *</span>
+ <div class="mt-2"><input class="field" type="text" name="name" maxlength="100" autocomplete="name" placeholder="Your full name"></div>
+ <span data-error="name" class="mt-1 hidden block text-xs" style="color: var(--destructive)"></span>
+ </label>
+ <label class="block">
+ <span class="text-sm font-medium">Email *</span>
+ <div class="mt-2"><input class="field" type="email" name="email" maxlength="255" autocomplete="email" placeholder="you@email.com"></div>
+ <span data-error="email" class="mt-1 hidden block text-xs" style="color: var(--destructive)"></span>
+ </label>
+ </div>
+ <label class="block">
+ <span class="text-sm font-medium">Your message *</span>
+ <div class="mt-2"><textarea rows="6" class="field" name="message" placeholder="Share your experience — what went well, what could be better, or any ideas you have for us." maxlength="5000"></textarea></div>
+ <span data-error="message" class="mt-1 hidden block text-xs" style="color: var(--destructive)"></span>
+ </label>
+ <button type="submit" id="feedback-submit" class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-accent px-6 py-3.5 text-sm font-semibold text-accent-foreground shadow-card transition-transform hover:-translate-y-0.5 disabled:opacity-60 sm:w-auto">
+ Submit feedback <i data-lucide="send" class="h-4 w-4"></i>
+ </button>
+ </div>
+ </form>
+
+ <aside class="feedback-aside space-y-5">
+ <div class="feedback-aside__card services-glance p-7">
+ <h2 class="font-display text-xl font-bold text-primary">What happens next?</h2>
+ <ul class="mt-5 space-y-4">
+ <li class="feedback-step">
+ <span class="feedback-step__icon"><i data-lucide="inbox" class="h-4 w-4"></i></span>
+ <span>Your message lands in our admin inbox immediately.</span>
+ </li>
+ <li class="feedback-step">
+ <span class="feedback-step__icon"><i data-lucide="mail-check" class="h-4 w-4"></i></span>
+ <span>We acknowledge every piece of feedback we receive.</span>
+ </li>
+ <li class="feedback-step">
+ <span class="feedback-step__icon"><i data-lucide="search" class="h-4 w-4"></i></span>
+ <span>Concerns are assessed and investigated where needed.</span>
+ </li>
+ <li class="feedback-step">
+ <span class="feedback-step__icon"><i data-lucide="sparkles" class="h-4 w-4"></i></span>
+ <span>We action improvements and share outcomes with you.</span>
+ </li>
+ </ul>
+ </div>
+ <div class="feedback-aside__card rounded-2xl border border-border bg-card p-6 shadow-card">
+ <h3 class="font-display text-lg font-bold text-primary">Prefer to talk?</h3>
+ <p class="mt-2 text-sm leading-relaxed text-foreground/75">Our team is happy to hear from you directly.</p>
+ <div class="mt-4 space-y-2 text-sm">
+ <a href="tel:1300011500" class="flex items-center gap-2 font-semibold text-primary hover:text-accent"><i data-lucide="phone" class="h-4 w-4 text-accent"></i> 1300 011 500</a>
+ <a href="mailto:info@ruhilcare.com.au" class="flex items-center gap-2 font-semibold text-primary hover:text-accent"><i data-lucide="mail" class="h-4 w-4 text-accent"></i> info@ruhilcare.com.au</a>
+ </div>
+ </div>
+ </aside>
+ </div>
+ </div>
+ </section>
+
+ <section class="bg-primary">
+ <div class="container-prose py-14 text-primary-foreground md:py-16">
+ <div class="flex flex-col gap-6 rounded-2xl border border-white/10 bg-white/5 p-8 md:flex-row md:items-center md:justify-between md:p-10">
+ <div>
+ <div class="text-xs uppercase tracking-[0.2em] text-accent">Get started</div>
+ <h2 class="mt-2 font-display text-2xl font-bold text-white md:text-3xl">Looking for NDIS supports instead?</h2>
+ <p class="mt-2 max-w-lg text-primary-foreground/85">Register your interest and our team will be in touch for a free, no-obligation conversation about your goals.</p>
+ </div>
+ <a href="register-interest.html" class="inline-flex w-fit shrink-0 items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-semibold text-accent-foreground shadow-card transition-transform hover:-translate-y-0.5">
+ Register interest <i data-lucide="arrow-right" class="h-4 w-4"></i>
+ </a>
+ </div>
+ </div>
+ </section>
+
+ </main>
+
+ <footer id="site-footer" class="site-footer"></footer>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+ <script src="../assets/js/site-header.js"></script>
+ <script src="../assets/js/site-footer.js"></script>
+ <script src="../assets/js/site-leads.js"></script> <script src="../assets/js/site-seo-data.js"></script>
+ <script src="../assets/js/site-seo.js"></script>
+ <script src="../assets/js/site-widgets.js"></script>
+
+ <script src="../assets/js/main.js"></script>
+ <script src="../assets/js/feedback.js"></script>
+</body>
+</html>
