@@ -1,43 +1,64 @@
-/**
- * Ruhil Care — send website leads to info@ruhilcare.com.au
- * Uses FormSubmit (https://formsubmit.co) — activate once via the confirmation email sent to the inbox.
- */
+// Form leads inbox — change LEADS_INBOX_EMAIL here to update every form on the site.
+// Uses FormSubmit (https://formsubmit.co/ajax/{email}) — activate once per inbox via the confirmation email.
+//
+// If you change this address: deploy, submit any form once, then click the FormSubmit activation link
+// sent to the new inbox (one-time setup per email address).
 (function () {
  "use strict";
 
- const DEFAULT_EMAIL = "info@ruhilcare.com.au";
+ /** Form delivery inbox — all form submissions are emailed here. */
+ var LEADS_INBOX_EMAIL = "info@ruhilcare.com.au";
 
  function getLeadsEmail() {
- return window.RuhilSite?.info?.email || DEFAULT_EMAIL;
+ return LEADS_INBOX_EMAIL.trim();
  }
 
  function getEndpoint() {
  return "https://formsubmit.co/ajax/" + encodeURIComponent(getLeadsEmail());
  }
 
+ function getMailtoUrl(subject, body) {
+ return (
+ "mailto:" +
+ encodeURIComponent(getLeadsEmail()) +
+ "?subject=" +
+ encodeURIComponent(subject) +
+ "&body=" +
+ encodeURIComponent(body)
+ );
+ }
+
  /**
  * @param {{ subject: string, fields: Record<string, string>, replyTo?: string, pageUrl?: string, mailtoBody?: string, allowMailtoFallback?: boolean }} options
  */
  async function submitLead(options) {
- const { subject, fields, replyTo, pageUrl, mailtoBody, allowMailtoFallback = true } = options;
- const payload = {
- ...fields,
+ var subject = options.subject;
+ var fields = options.fields || {};
+ var replyTo = options.replyTo;
+ var pageUrl = options.pageUrl || window.location.href;
+ var mailtoBody = options.mailtoBody;
+ var allowMailtoFallback = options.allowMailtoFallback !== false;
+
+ var payload = Object.assign({}, fields, {
  _subject: subject,
  _template: "table",
  _captcha: "false",
- };
+ _honey: "",
+ inbox: getLeadsEmail(),
+ source_page: pageUrl,
+ submitted_at: new Date().toISOString(),
+ });
 
  if (replyTo) payload._replyto = replyTo;
- if (pageUrl || window.location.href) payload.source_page = pageUrl || window.location.href;
 
  try {
- const res = await fetch(getEndpoint(), {
+ var res = await fetch(getEndpoint(), {
  method: "POST",
  headers: { "Content-Type": "application/json", Accept: "application/json" },
  body: JSON.stringify(payload),
  });
 
- let data = {};
+ var data = {};
  try {
  data = await res.json();
  } catch (_) {}
@@ -49,14 +70,7 @@
  return { ok: true, fallback: false };
  } catch (err) {
  if (allowMailtoFallback && mailtoBody) {
- const mailto =
- "mailto:" +
- encodeURIComponent(getLeadsEmail()) +
- "?subject=" +
- encodeURIComponent(subject) +
- "&body=" +
- encodeURIComponent(mailtoBody);
- window.location.href = mailto;
+ window.location.href = getMailtoUrl(subject, mailtoBody);
  return { ok: true, fallback: true };
  }
  throw err;
@@ -64,18 +78,18 @@
  }
 
  function initNewsletterForms() {
- document.querySelectorAll("[data-leads-newsletter]").forEach((form) => {
+ document.querySelectorAll("[data-leads-newsletter]").forEach(function (form) {
  if (form.dataset.leadsReady) return;
  form.dataset.leadsReady = "1";
 
- const btn = form.querySelector('button[type="submit"]');
- const note = form.querySelector("[data-newsletter-note]");
- const defaultBtnText = btn?.textContent || "Subscribe";
+ var btn = form.querySelector('button[type="submit"]');
+ var note = form.querySelector("[data-newsletter-note]");
+ var defaultBtnText = (btn && btn.textContent) || "Subscribe";
 
- form.addEventListener("submit", async (e) => {
+ form.addEventListener("submit", async function (e) {
  e.preventDefault();
- const input = form.querySelector('input[name="email"]');
- const email = (input?.value || "").trim();
+ var input = form.querySelector('input[name="email"]');
+ var email = (input && input.value || "").trim();
  if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
  if (note) {
  note.textContent = "Please enter a valid email address.";
@@ -92,7 +106,7 @@
  try {
  await submitLead({
  subject: "Newsletter subscription — Ruhil Care",
- fields: { email, lead_type: "Newsletter" },
+ fields: { email: email, lead_type: "Newsletter" },
  replyTo: email,
  mailtoBody: "Newsletter subscription\n\nEmail: " + email,
  });
@@ -104,7 +118,7 @@
  }
  } catch (_) {
  if (note) {
- note.textContent = "Something went wrong. Please email us directly.";
+ note.textContent = "Something went wrong. Please email us at " + getLeadsEmail() + ".";
  note.classList.remove("hidden");
  }
  } finally {
@@ -118,8 +132,10 @@
  }
 
  window.RuhilSiteLeads = {
- getLeadsEmail,
- submitLead,
- initNewsletterForms,
+ LEADS_INBOX_EMAIL: LEADS_INBOX_EMAIL,
+ getLeadsEmail: getLeadsEmail,
+ getMailtoUrl: getMailtoUrl,
+ submitLead: submitLead,
+ initNewsletterForms: initNewsletterForms,
  };
 })();

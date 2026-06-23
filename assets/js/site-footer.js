@@ -56,8 +56,8 @@
  <div class="container-prose py-12 sm:py-14 md:py-16">
  <div class="site-footer__grid">
  <div class="site-footer__brand">
- <a href="${ctx.home}" class="inline-flex items-center rounded-lg bg-white p-2">
- <img src="${ctx.assets}images/ruhil-logo.png" alt="Ruhil Care" class="h-14 w-auto object-contain sm:h-16 md:h-20">
+ <a href="${ctx.home}" class="site-footer__logo-link">
+ <img src="${ctx.assets}images/ruhil-logo.png" alt="Ruhil Care" class="site-footer__logo">
  </a>
  <p class="mt-5 max-w-md text-sm leading-relaxed text-primary-foreground/80 sm:mt-6">
  Ruhil Care started with the vision of a space that is safe and accessible for people with special needs — so they have choice and control over the supports in their life.

@@ -1,6 +1,10 @@
 (function () {
  "use strict";
 
+ function leadsEmail() {
+ return (window.RuhilSiteLeads && window.RuhilSiteLeads.getLeadsEmail()) || "info@ruhilcare.com.au";
+ }
+
  function validate(form) {
  var errors = {};
  var name = (form.name.value || "").trim();
@@ -89,11 +93,9 @@
  };
 
  if (!submit) {
- window.location.href =
- "mailto:info@ruhilcare.com.au?subject=" +
- encodeURIComponent(subject) +
- "&body=" +
- encodeURIComponent(mailtoBody);
+ window.location.href = window.RuhilSiteLeads?.getMailtoUrl
+ ? window.RuhilSiteLeads.getMailtoUrl(subject, mailtoBody)
+ : "mailto:" + encodeURIComponent(leadsEmail()) + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(mailtoBody);
  setTimeout(done, 400);
  return;
  }
@@ -118,7 +120,7 @@
  .catch(function () {
  submitBtn.disabled = false;
  submitBtn.textContent = "Submit enquiry";
- alert("We couldn't send your enquiry. Please call 1300 011 500 or email info@ruhilcare.com.au.");
+ alert("We couldn't send your enquiry. Please call 1300 011 500 or email " + leadsEmail() + ".");
  });
  });
  }

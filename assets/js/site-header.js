@@ -200,11 +200,11 @@
  mount.className = "site-header sticky top-0 z-50 border-b border-border/60 bg-background/95 backdrop-blur";
  mount.innerHTML = `
  <div class="site-header__bar container-prose">
- <div class="site-header__brand">
+ <div class="site-header__brand" aria-label="Ruhil Care — NDIS Registered Provider">
  <a href="${ctx.root}index.html" class="site-header__logo-link">
- <img src="${ctx.assets}images/ruhil-logo.png" alt="Ruhil Care" class="site-header__logo">
+ <img src="${ctx.assets}images/ruhil-logo.png" alt="Ruhil Care — With you, for you, forever" class="site-header__logo" width="100" height="85" fetchpriority="high" decoding="async">
  </a>
- <img src="${ctx.assets}images/ndis-registered-provider.webp" alt="NDIS Registered Provider" class="site-header__badge">
+ <img src="${ctx.assets}images/ndis-registered-provider.webp" alt="NDIS Registered Provider" class="site-header__badge" width="120" height="80">
  </div>
 
  <nav class="site-header__nav" aria-label="Main navigation">
